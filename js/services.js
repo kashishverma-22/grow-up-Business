@@ -1475,3 +1475,275 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 });
+
+/* =========================================================
+   SERVICE ENQUIRY FORM
+   ========================================================= */
+
+document.addEventListener("DOMContentLoaded", function () {
+  /* =====================================================
+     EMAILJS CONFIGURATION
+     ===================================================== */
+
+  emailjs.init({
+    publicKey: "YOUR_PUBLIC_KEY",
+  });
+
+  const SERVICE_ID = "YOUR_SERVICE_ID";
+  const TEMPLATE_ID = "YOUR_TEMPLATE_ID";
+
+  /* =====================================================
+     GET CURRENT SERVICE
+     ===================================================== */
+
+  const urlParams = new URLSearchParams(window.location.search);
+
+  let serviceKey = urlParams.get("service");
+
+  if (!serviceKey || !services[serviceKey]) {
+    serviceKey = "business-consulting";
+  }
+
+  const currentService = services[serviceKey];
+
+  /* =====================================================
+     FORM
+     ===================================================== */
+
+  const serviceForm = document.getElementById("serviceEnquiryForm");
+
+  if (!serviceForm) {
+    return;
+  }
+
+  /* =====================================================
+     FORM ELEMENTS
+     ===================================================== */
+
+  const nameInput = document.getElementById("userName");
+  const businessInput = document.getElementById("businessName");
+  const phoneInput = document.getElementById("userPhone");
+  const emailInput = document.getElementById("userEmail");
+  const messageInput = document.getElementById("userMessage");
+
+  const serviceInput = document.getElementById("serviceName");
+  const formNameInput = document.getElementById("formName");
+
+  const submitBtn = serviceForm.querySelector('button[type="submit"]');
+
+  /* =====================================================
+     AUTOMATIC SERVICE NAME
+     ===================================================== */
+
+  if (serviceInput) {
+    serviceInput.value = currentService.title;
+  }
+
+  if (formNameInput) {
+    formNameInput.value = currentService.title + " Enquiry";
+  }
+
+  /* =====================================================
+     SHOW SERVICE NAME ON FORM
+     ===================================================== */
+
+  const serviceDisplay = document.getElementById("serviceDisplay");
+
+  if (serviceDisplay) {
+    serviceDisplay.textContent = currentService.title;
+  }
+
+  /* =====================================================
+     FORM SUBMIT
+     ===================================================== */
+
+  serviceForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    /* ================================================
+       GET VALUES
+       ================================================ */
+
+    const userName = nameInput ? nameInput.value.trim() : "";
+
+    const businessName = businessInput ? businessInput.value.trim() : "";
+
+    const userPhone = phoneInput ? phoneInput.value.trim() : "";
+
+    const userEmail = emailInput ? emailInput.value.trim() : "";
+
+    const userMessage = messageInput ? messageInput.value.trim() : "";
+
+    /* ================================================
+       BASIC VALIDATION
+       ================================================ */
+
+    if (!userName) {
+      alert("Please enter your name.");
+      if (nameInput) nameInput.focus();
+      return;
+    }
+
+    if (!userPhone) {
+      alert("Please enter your mobile number.");
+      if (phoneInput) phoneInput.focus();
+      return;
+    }
+
+    if (!userEmail) {
+      alert("Please enter your email address.");
+      if (emailInput) emailInput.focus();
+      return;
+    }
+
+    /* ================================================
+       EMAIL VALIDATION
+       ================================================ */
+
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (!emailPattern.test(userEmail)) {
+      alert("Please enter a valid email address.");
+      if (emailInput) emailInput.focus();
+      return;
+    }
+
+    /* ================================================
+       PHONE VALIDATION
+       ================================================ */
+
+    const phonePattern = /^[0-9+\-\s()]{7,20}$/;
+
+    if (!phonePattern.test(userPhone)) {
+      alert("Please enter a valid mobile number.");
+      if (phoneInput) phoneInput.focus();
+      return;
+    }
+
+    /* ================================================
+       BUTTON LOADING
+       ================================================ */
+
+    const originalButtonText = submitBtn ? submitBtn.innerHTML : "";
+
+    if (submitBtn) {
+      submitBtn.disabled = true;
+
+      submitBtn.innerHTML =
+        '<i class="fa-solid fa-spinner fa-spin"></i> Sending...';
+    }
+
+    /* ================================================
+       EMAILJS TEMPLATE PARAMETERS
+       ================================================ */
+
+    const templateParams = {
+      /* Current Service */
+
+      form_name: currentService.title + " Enquiry",
+
+      service_name: currentService.title,
+
+      service_category: currentService.category,
+
+      service_number: currentService.number,
+
+      /* Customer Details */
+
+      user_name: userName,
+
+      name: userName,
+
+      business: businessName,
+
+      business_name: businessName,
+
+      user_phone: userPhone,
+
+      phone: userPhone,
+
+      user_email: userEmail,
+
+      email: userEmail,
+
+      message: userMessage,
+
+      /* Extra Information */
+
+      service: currentService.title,
+
+      page_url: window.location.href,
+
+      date: new Date().toLocaleString("en-IN"),
+    };
+
+    /* ================================================
+       SEND EMAIL
+       ================================================ */
+
+    emailjs
+      .send(SERVICE_ID, TEMPLATE_ID, templateParams)
+
+      .then(function (response) {
+        console.log("SUCCESS!", response.status, response.text);
+
+        /* ============================================
+           SUCCESS MESSAGE
+           ============================================ */
+
+        alert(
+          "Thank you! Your enquiry for " +
+            currentService.title +
+            " has been sent successfully. Our team will contact you soon.",
+        );
+
+        /* ============================================
+           RESET FORM
+           ============================================ */
+
+        serviceForm.reset();
+
+        /* ============================================
+           RESTORE SERVICE NAME AFTER RESET
+           ============================================ */
+
+        if (serviceInput) {
+          serviceInput.value = currentService.title;
+        }
+
+        if (formNameInput) {
+          formNameInput.value = currentService.title + " Enquiry";
+        }
+
+        /* ============================================
+           RESTORE BUTTON
+           ============================================ */
+
+        if (submitBtn) {
+          submitBtn.disabled = false;
+
+          submitBtn.innerHTML = originalButtonText;
+        }
+      })
+
+      /* ================================================
+         ERROR
+         ================================================ */
+
+      .catch(function (error) {
+        console.error("EMAILJS ERROR:", error);
+
+        alert("Sorry! Your enquiry could not be sent. Please try again.");
+
+        /* ============================================
+           RESTORE BUTTON
+           ============================================ */
+
+        if (submitBtn) {
+          submitBtn.disabled = false;
+
+          submitBtn.innerHTML = originalButtonText;
+        }
+      });
+  });
+});

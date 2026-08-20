@@ -29,9 +29,6 @@
 </head>
 
 <body>
-  <!-- =====================================================
-         HEADER
-    ====================================================== -->
 
   <header class="main-header">
     <div class="container">
@@ -377,6 +374,215 @@
         </div>
       </div>
     </section>
+    <!-- =====================================================
+     SERVICE ENQUIRY FORM
+====================================================== -->
+
+    <section class="service-enquiry">
+      <div class="container">
+
+        <div class="enquiry-wrapper">
+
+          <!-- LEFT CONTENT -->
+          <div class="enquiry-content">
+
+            <span class="section-tag">GET IN TOUCH</span>
+
+            <h2>
+              Let's Discuss Your
+              <span>Business Requirements.</span>
+            </h2>
+
+            <p>
+              Tell us about your requirements and our team will get in touch
+              with you to discuss the right solution for your business.
+            </p>
+
+            <div class="enquiry-points">
+
+              <div class="enquiry-point">
+                <i class="fa-solid fa-check"></i>
+                <div>
+                  <strong>Expert Guidance</strong>
+                  <span>Get professional guidance for your business.</span>
+                </div>
+              </div>
+
+              <div class="enquiry-point">
+                <i class="fa-solid fa-check"></i>
+                <div>
+                  <strong>Customized Solutions</strong>
+                  <span>Solutions based on your actual requirements.</span>
+                </div>
+              </div>
+
+              <div class="enquiry-point">
+                <i class="fa-solid fa-check"></i>
+                <div>
+                  <strong>Quick Response</strong>
+                  <span>Our team will contact you shortly.</span>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <!-- RIGHT FORM -->
+          <div class="service-form-box">
+
+            <div class="form-header">
+
+              <span class="form-small-title">
+                SERVICE ENQUIRY
+              </span>
+
+              <h3>
+                Request a <span>Consultation</span>
+              </h3>
+
+              <p>
+                Fill in the details below and we'll get back to you.
+              </p>
+
+            </div>
+
+
+            <form id="serviceEnquiryForm">
+
+              <!-- SERVICE -->
+              <div class="form-field">
+                <label for="serviceName">
+                  Selected Service
+                </label>
+
+                <div class="input-box">
+                  <i class="fa-solid fa-briefcase"></i>
+
+                  <input type="text" id="serviceName" name="service" readonly />
+                </div>
+              </div>
+
+
+              <!-- NAME + BUSINESS -->
+              <div class="form-row">
+
+                <div class="form-field">
+
+                  <label for="userName">
+                    Your Name *
+                  </label>
+
+                  <div class="input-box">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    <input type="text" id="userName" name="name" placeholder="Enter your name" required />
+
+                  </div>
+
+                </div>
+
+
+                <div class="form-field">
+
+                  <label for="businessName">
+                    Business Name
+                  </label>
+
+                  <div class="input-box">
+
+                    <i class="fa-solid fa-building"></i>
+
+                    <input type="text" id="businessName" name="business" placeholder="Business name" />
+
+                  </div>
+
+                </div>
+
+              </div>
+
+
+              <!-- PHONE + EMAIL -->
+              <div class="form-row">
+
+                <div class="form-field">
+
+                  <label for="phone">
+                    Mobile Number *
+                  </label>
+
+                  <div class="input-box">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <input type="tel" id="phone" name="phone" placeholder="Enter mobile number" required />
+
+                  </div>
+
+                </div>
+
+
+                <div class="form-field">
+
+                  <label for="email">
+                    Email Address *
+                  </label>
+
+                  <div class="input-box">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <input type="email" id="email" name="email" placeholder="Enter email address" required />
+
+                  </div>
+
+                </div>
+
+              </div>
+
+
+              <!-- MESSAGE -->
+              <div class="form-field">
+
+                <label for="message">
+                  Your Requirement *
+                </label>
+
+                <div class="input-box textarea-box">
+
+                  <i class="fa-solid fa-message"></i>
+
+                  <textarea id="message" name="message" rows="5" placeholder="Tell us about your requirement..."
+                    required></textarea>
+
+                </div>
+
+              </div>
+
+
+              <!-- SUBMIT -->
+              <button type="submit" class="form-submit">
+
+                <span>Send Enquiry</span>
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+              </button>
+
+
+              <!-- STATUS -->
+              <div id="formMessage" class="form-message"></div>
+
+            </form>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
 
     <!-- =================================================
              CTA
@@ -408,13 +614,12 @@
       </div>
     </section>
 
-    <!-- =================================================
-             FOOTER
-        ================================================== -->
+   
 
     <footer class="footer">
       <div class="container">
         <div class="footer-grid">
+          <!-- Company -->
           <div class="footer-about">
             <a href="index.html" class="footer-logo">
               <div class="logo-placeholder">
@@ -422,9 +627,8 @@
               </div>
 
               <div class="logo-text">
-                <strong> GROW UP </strong>
-
-                <span> WITH RD </span>
+                <strong>GROW UP</strong>
+                <span>WITH RD</span>
               </div>
             </a>
 
@@ -434,24 +638,25 @@
             </p>
 
             <div class="social-links">
-              <a href="#">
+              <a href="#" aria-label="Facebook">
                 <i class="fa-brands fa-facebook-f"></i>
               </a>
 
-              <a href="#">
+              <a href="#" aria-label="Instagram">
                 <i class="fa-brands fa-instagram"></i>
               </a>
 
-              <a href="#">
+              <a href="#" aria-label="YouTube">
                 <i class="fa-brands fa-youtube"></i>
               </a>
 
-              <a href="#">
+              <a href="#" aria-label="LinkedIn">
                 <i class="fa-brands fa-linkedin-in"></i>
               </a>
             </div>
           </div>
 
+          <!-- Quick Links -->
           <div class="footer-column">
             <h3>Quick Links</h3>
 
@@ -474,8 +679,9 @@
             </ul>
           </div>
 
+          <!-- Services -->
           <div class="footer-column">
-            <h3>Our Services</h3>
+            <h3>Services</h3>
 
             <ul>
               <li>
@@ -491,9 +697,7 @@
               </li>
 
               <li>
-                <a href="services-details.html?service=leads-services">
-                  Leads Services
-                </a>
+                <a href="services-details.html?service=data-analytics"> Data Analytics </a>
               </li>
 
               <li>
@@ -503,13 +707,12 @@
               </li>
 
               <li>
-                <a href="services-details.html?service=content-writing">
-                  Content Writing
-                </a>
+                <a href="services-details.html?service=leads-services"> Leads Services </a>
               </li>
             </ul>
           </div>
 
+          <!-- Contact -->
           <div class="footer-column footer-contact">
             <h3>Contact Us</h3>
 
@@ -538,6 +741,7 @@
           </div>
         </div>
 
+        <!-- Copyright -->
         <div class="footer-bottom">
           <p>© 2026 Grow Up With RD. All Rights Reserved.</p>
 
