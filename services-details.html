@@ -4,28 +4,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
   <title>Service Details | Grow Up With RD</title>
-
   <meta name="description"
-    content="Explore professional business growth, digital marketing, website designing, lead generation and creative services from Grow Up With RD." />
+    content="Explore professional business growth, digital marketing, website designing, lead generation, consulting and creative services by Grow Up With RD." />
 
-  <!-- Google Fonts -->
+  <!-- GOOGLE FONT -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
     rel="stylesheet" />
 
-  <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
 
-  <!-- Main CSS -->
-  <link rel="stylesheet" href="css/style.css" />
-
-  <!-- Service Details CSS -->
   <link rel="stylesheet" href="css/services-details.css" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 
 <body>
@@ -33,53 +26,52 @@
   <header class="main-header">
     <div class="container">
       <nav class="navbar">
-        <!-- LOGO -->
-
+        <!-- Logo -->
         <a href="index.html" class="logo">
           <div class="logo-placeholder">
             <span>G</span>
           </div>
 
           <div class="logo-text">
-            <strong> GROW UP </strong>
-
-            <span> WITH RD </span>
+            <strong>GROW UP</strong>
+            <span>WITH RD</span>
           </div>
         </a>
 
-        <!-- MOBILE MENU -->
-
+        <!-- Mobile Menu Button -->
         <button class="menu-toggle" id="menuToggle" aria-label="Open Menu">
           <i class="fa-solid fa-bars"></i>
         </button>
 
-        <!-- NAV MENU -->
-
+        <!-- Navigation -->
         <div class="nav-menu" id="navMenu">
           <ul class="nav-list">
             <li>
-              <a href="index.html" class="nav-link"> Home </a>
+              <a href="index.html" class="nav-link active"> Home </a>
             </li>
 
             <li>
               <a href="about.html" class="nav-link"> About Us </a>
             </li>
 
-            <!-- SERVICES -->
-
+            <!-- Services Dropdown -->
             <li class="dropdown">
-              <a href="services.html" class="nav-link dropdown-toggle active">
+              <a href="#" class="nav-link dropdown-toggle">
                 Services
 
                 <i class="fa-solid fa-chevron-down"></i>
               </a>
 
               <ul class="dropdown-menu">
+                <!-- 01 -->
+
                 <li>
                   <a href="services-details.html?service=business-consulting">
                     Business Consulting
                   </a>
                 </li>
+
+                <!-- 02 -->
 
                 <li>
                   <a href="services-details.html?service=tele-calling">
@@ -87,11 +79,15 @@
                   </a>
                 </li>
 
+                <!-- 03 -->
+
                 <li>
                   <a href="services-details.html?service=digital-marketing">
                     Digital Marketing
                   </a>
                 </li>
+
+                <!-- 04 -->
 
                 <li>
                   <a href="services-details.html?service=social-media-planning">
@@ -99,11 +95,15 @@
                   </a>
                 </li>
 
+                <!-- 05 -->
+
                 <li>
                   <a href="services-details.html?service=data-analytics">
                     Data Analytics
                   </a>
                 </li>
+
+                <!-- 06 -->
 
                 <li>
                   <a href="services-details.html?service=leads-services">
@@ -111,11 +111,15 @@
                   </a>
                 </li>
 
+                <!-- 07 -->
+
                 <li>
                   <a href="services-details.html?service=website-designing">
                     Website Designing
                   </a>
                 </li>
+
+                <!-- 08 -->
 
                 <li>
                   <a href="services-details.html?service=content-writing">
@@ -123,11 +127,15 @@
                   </a>
                 </li>
 
+                <!-- 09 -->
+
                 <li>
                   <a href="services-details.html?service=photography">
                     Photography
                   </a>
                 </li>
+
+                <!-- 10 -->
 
                 <li>
                   <a href="services-details.html?service=catalogue-designing">
@@ -135,11 +143,15 @@
                   </a>
                 </li>
 
+                <!-- 11 -->
+
                 <li>
                   <a href="services-details.html?service=online-marketplace">
                     Online Marketplace Handling
                   </a>
                 </li>
+
+                <!-- 12 -->
 
                 <li>
                   <a href="services-details.html?service=government-trade-portal">
@@ -154,9 +166,9 @@
             </li>
           </ul>
 
-          <a href="contact.html#contact-form" class="nav-btn">
+          <!-- Navbar CTA -->
+          <a href="#enquiry" class="nav-btn">
             Get Started
-
             <i class="fa-solid fa-arrow-right"></i>
           </a>
         </div>
@@ -165,595 +177,567 @@
   </header>
 
   <!-- =====================================================
-         MAIN
+     SERVICE HERO
+===================================================== -->
+  <section class="service-hero">
+
+    <div class="hero-bg-circle hero-circle-one"></div>
+    <div class="hero-bg-circle hero-circle-two"></div>
+
+    <div class="container hero-container">
+
+      <!-- ================= LEFT CONTENT ================= -->
+      <div class="hero-left">
+
+        <!-- Dynamic Service Title -->
+        <h1 id="serviceTitle">
+          Business Consulting
+        </h1>
+
+        <div class="hero-title-line"></div>
+
+        <!-- Dynamic Description -->
+        <p class="hero-description" id="serviceShortDescription">
+          Strategic guidance and practical solutions to help businesses
+          improve operations, identify opportunities and achieve sustainable
+          growth.
+        </p>
+
+        <!-- Dynamic Service Introduction -->
+        <div class="hero-info">
+
+          <h3 id="heroInfoTitle">
+            Professional solutions designed for your business
+          </h3>
+
+          <div class="hero-points">
+
+            <div class="hero-point">
+              <span class="point-number">1.</span>
+              <span>Professional Support</span>
+            </div>
+
+            <div class="hero-point">
+              <span class="point-number">2.</span>
+              <span>Business Focused Solutions</span>
+            </div>
+
+            <div class="hero-point">
+              <span class="point-number">3.</span>
+              <span>Practical &amp; Growth Oriented</span>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- TRUST AREA -->
+        <div class="hero-trust-area">
+
+          <div class="trust-badge">
+            <div class="trust-icon">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+
+            <div>
+              <strong>Trusted Support</strong>
+              <span>Professional Service</span>
+            </div>
+          </div>
+
+          <div class="trust-badge">
+            <div class="trust-icon">
+              <i class="fa-solid fa-circle-check"></i>
+            </div>
+
+            <div>
+              <strong>Business Focused</strong>
+              <span>Practical Solutions</span>
+            </div>
+          </div>
+
+          <div class="trust-badge">
+            <div class="trust-icon">
+              <i class="fa-solid fa-chart-line"></i>
+            </div>
+
+            <div>
+              <strong>Growth Oriented</strong>
+              <span>Better Results</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- ================= RIGHT FORM ================= -->
+      <div class="hero-form-wrapper">
+
+        <div class="hero-form-header">
+
+          <div class="form-icon">
+            <i class="fa-solid fa-paper-plane"></i>
+          </div>
+
+          <div>
+            <span class="form-small-title">
+              GET IN TOUCH
+            </span>
+
+            <h2>
+              Let's Grow Your Business
+            </h2>
+          </div>
+
+        </div>
+
+        <form id="serviceEnquiryForm" class="service-enquiry-form">
+
+          <!-- HIDDEN SERVICE -->
+          <input type="hidden" id="serviceName" name="service_name" value="" />
+
+          <input type="hidden" id="formName" name="form_name" value="" />
+
+          <!-- NAME -->
+          <div class="form-field">
+
+            <label for="userName">
+              Your Name
+              <span>*</span>
+            </label>
+
+            <div class="input-box">
+
+              <i class="fa-regular fa-user"></i>
+
+              <input type="text" id="userName" name="user_name" placeholder="Enter your name" autocomplete="name" />
+
+            </div>
+
+          </div>
+
+
+          <!-- BUSINESS -->
+          <div class="form-field">
+
+            <label for="businessName">
+              Business Name
+            </label>
+
+            <div class="input-box">
+
+              <i class="fa-solid fa-building"></i>
+
+              <input type="text" id="businessName" name="business_name" placeholder="Enter business name"
+                autocomplete="organization" />
+
+            </div>
+
+          </div>
+
+
+          <!-- PHONE -->
+          <div class="form-field">
+
+            <label for="userPhone">
+              Mobile Number
+              <span>*</span>
+            </label>
+
+            <div class="input-box">
+
+              <i class="fa-solid fa-phone"></i>
+
+              <input type="tel" id="userPhone" name="user_phone" placeholder="Enter mobile number" autocomplete="tel" />
+
+            </div>
+
+          </div>
+
+
+          <!-- EMAIL -->
+          <div class="form-field">
+
+            <label for="userEmail">
+              Email Address
+              <span>*</span>
+            </label>
+
+            <div class="input-box">
+
+              <i class="fa-regular fa-envelope"></i>
+
+              <input type="email" id="userEmail" name="user_email" placeholder="Enter email address"
+                autocomplete="email" />
+
+            </div>
+
+          </div>
+
+
+          <!-- MESSAGE -->
+          <div class="form-field">
+
+            <label for="userMessage">
+              Tell Us About Your Requirement
+            </label>
+
+            <div class="input-box textarea-box">
+
+              <i class="fa-regular fa-message"></i>
+
+              <textarea id="userMessage" name="message" rows="3" placeholder="Write your requirement..."></textarea>
+
+            </div>
+
+          </div>
+
+
+          <!-- SUBMIT -->
+          <button type="submit" class="form-submit-btn">
+
+            <span>
+              Send Enquiry
+            </span>
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+          </button>
+
+
+          <!-- PRIVACY -->
+          <div class="form-note">
+
+            <i class="fa-solid fa-lock"></i>
+
+            <span>
+              Your information is safe and will only be used to contact you.
+            </span>
+
+          </div>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- =====================================================
+         OVERVIEW SECTION
     ====================================================== -->
 
-  <main>
-    <!-- =================================================
-             SERVICE HERO
-        ================================================== -->
+  <section class="service-overview" id="serviceOverview">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label"> ABOUT THE SERVICE </span>
 
-    <section class="service-detail-hero">
-      <div class="container">
-        <div class="service-detail-hero-grid">
-          <!-- LEFT -->
+        <h2 id="overviewTitle">
+          Build A Stronger Business With
 
-          <div class="service-detail-hero-content">
-            <div class="service-detail-tag">
-              <i id="heroIcon" class="fa-solid fa-chart-line"></i>
-
-              <span id="heroCategory"> OUR SERVICE </span>
-            </div>
-
-            <h1 id="serviceTitle">Business Consulting</h1>
-
-            <p id="serviceShortDescription">
-              Strategic guidance and practical solutions to help your business
-              grow.
-            </p>
-
-            <div class="service-breadcrumb">
-              <a href="index.html"> Home </a>
-
-              <i class="fa-solid fa-angle-right"></i>
-
-              <a href="services.html"> Services </a>
-
-              <i class="fa-solid fa-angle-right"></i>
-
-              <span id="breadcrumbTitle"> Business Consulting </span>
-            </div>
-          </div>
-
-          <!-- RIGHT -->
-
-          <div class="service-hero-visual">
-            <div class="hero-circle-detail"></div>
-
-            <div class="service-main-icon">
-              <i id="heroBigIcon" class="fa-solid fa-chart-line"> </i>
-            </div>
-
-            <div class="detail-floating-card detail-card-one">
-              <i class="fa-solid fa-arrow-trend-up"></i>
-
-              <div>
-                <strong>Growth</strong>
-                <span>Focused Solutions</span>
-              </div>
-            </div>
-
-            <div class="detail-floating-card detail-card-two">
-              <i class="fa-solid fa-check"></i>
-
-              <div>
-                <strong>Professional</strong>
-                <span>Expert Support</span>
-              </div>
-            </div>
-          </div>
-        </div>
+          <span> Smart Strategy. </span>
+        </h2>
       </div>
-    </section>
 
-    <!-- =================================================
-             OVERVIEW
-        ================================================== -->
+      <div class="overview-layout">
+        <!-- LEFT CONTENT -->
 
-    <section class="service-overview">
-      <div class="container">
-        <div class="overview-grid">
-          <!-- CONTENT -->
-
-          <div class="overview-content">
-            <span class="section-tag"> SERVICE OVERVIEW </span>
-
-            <h2 id="overviewTitle">
-              Grow Your Business With
-              <span>Smarter Solutions.</span>
-            </h2>
-
-            <div id="overviewContent">
-              <p>
-                We provide practical and result-focused solutions designed
-                around your business goals.
-              </p>
-
-              <p>
-                Our team combines strategic thinking, digital expertise and
-                creative solutions to help businesses build a stronger
-                presence and achieve sustainable growth.
-              </p>
-            </div>
-
-            <a href="contact.html#contact-form" class="primary-btn">
-              Get Started
-
-              <i class="fa-solid fa-arrow-right"></i>
-            </a>
-          </div>
-
-          <!-- VISUAL -->
-
-          <div class="overview-visual">
-            <div class="overview-box">
-              <div class="overview-box-icon">
-                <i id="overviewIcon" class="fa-solid fa-chart-line"> </i>
-              </div>
-
-              <span id="overviewNumber"> 01 </span>
-
-              <h3 id="overviewCardTitle">Business Consulting</h3>
-
-              <p>
-                Professional support designed around your business
-                requirements.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =================================================
-             WHAT WE OFFER
-        ================================================== -->
-
-    <section class="service-offers">
-      <div class="container">
-        <div class="section-heading-center">
-          <span class="section-tag"> WHAT WE OFFER </span>
-
-          <h2>
-            Solutions Designed For
-            <span>Your Growth.</span>
-          </h2>
+        <div class="overview-content" id="overviewContent">
+          <p>
+            Our Business Consulting service helps businesses identify
+            challenges, improve their processes and create practical
+            strategies for sustainable growth.
+          </p>
 
           <p>
-            Everything you need to improve your business, strengthen your
-            brand and reach your goals.
+            We work with you to understand your business goals, market
+            position and opportunities so you can make better decisions with
+            confidence.
           </p>
         </div>
 
-        <div class="offer-grid" id="offerGrid">
-          <!-- JS WILL LOAD OFFERS -->
-        </div>
-      </div>
-    </section>
+        <!-- RIGHT CARD -->
 
-    <!-- =================================================
-             PROCESS
-        ================================================== -->
+        <div class="overview-card">
+          <div class="overview-card-icon">
+            <i id="overviewIcon" class="fa-solid fa-chart-line"> </i>
+          </div>
 
-    <section class="service-process">
-      <div class="container">
-        <div class="section-heading-center dark-heading">
-          <span class="section-tag"> OUR PROCESS </span>
+          <span class="overview-number" id="overviewNumber"> 01 </span>
 
-          <h2>
-            Simple Process.
-            <span>Real Results.</span>
-          </h2>
+          <h3 id="overviewCardTitle">Business Consulting</h3>
 
           <p>
-            We follow a clear and structured approach to deliver effective
-            solutions.
+            Practical strategies designed to support your business growth.
           </p>
-        </div>
 
-        <div class="process-grid" id="processGrid">
-          <!-- JS -->
-        </div>
-      </div>
-    </section>
-
-    <!-- =================================================
-             BENEFITS
-        ================================================== -->
-
-    <section class="service-benefits">
-      <div class="container">
-        <div class="benefits-grid">
-          <div class="benefits-content">
-            <span class="section-tag"> WHY THIS SERVICE </span>
-
-            <h2 id="benefitsTitle">
-              Why Your Business
-              <span>Needs This.</span>
-            </h2>
-
-            <p id="benefitsDescription">
-              The right solution can help your business save time, improve
-              performance and create new growth opportunities.
-            </p>
-          </div>
-
-          <div class="benefits-list" id="benefitsList">
-            <!-- JS -->
+          <div class="card-arrow">
+            <i class="fa-solid fa-arrow-right"></i>
           </div>
         </div>
       </div>
-    </section>
-    <!-- =====================================================
-     SERVICE ENQUIRY FORM
-====================================================== -->
-
-    <section class="service-enquiry">
-      <div class="container">
-
-        <div class="enquiry-wrapper">
-
-          <!-- LEFT CONTENT -->
-          <div class="enquiry-content">
-
-            <span class="section-tag">GET IN TOUCH</span>
-
-            <h2>
-              Let's Discuss Your
-              <span>Business Requirements.</span>
-            </h2>
-
-            <p>
-              Tell us about your requirements and our team will get in touch
-              with you to discuss the right solution for your business.
-            </p>
-
-            <div class="enquiry-points">
-
-              <div class="enquiry-point">
-                <i class="fa-solid fa-check"></i>
-                <div>
-                  <strong>Expert Guidance</strong>
-                  <span>Get professional guidance for your business.</span>
-                </div>
-              </div>
-
-              <div class="enquiry-point">
-                <i class="fa-solid fa-check"></i>
-                <div>
-                  <strong>Customized Solutions</strong>
-                  <span>Solutions based on your actual requirements.</span>
-                </div>
-              </div>
-
-              <div class="enquiry-point">
-                <i class="fa-solid fa-check"></i>
-                <div>
-                  <strong>Quick Response</strong>
-                  <span>Our team will contact you shortly.</span>
-                </div>
-              </div>
-
-            </div>
-
-          </div>
-
-
-          <!-- RIGHT FORM -->
-          <div class="service-form-box">
-
-            <div class="form-header">
-
-              <span class="form-small-title">
-                SERVICE ENQUIRY
-              </span>
-
-              <h3>
-                Request a <span>Consultation</span>
-              </h3>
-
-              <p>
-                Fill in the details below and we'll get back to you.
-              </p>
-
-            </div>
-
-
-            <form id="serviceEnquiryForm">
-
-              <!-- SERVICE -->
-              <div class="form-field">
-                <label for="serviceName">
-                  Selected Service
-                </label>
-
-                <div class="input-box">
-                  <i class="fa-solid fa-briefcase"></i>
-
-                  <input type="text" id="serviceName" name="service" readonly />
-                </div>
-              </div>
-
-
-              <!-- NAME + BUSINESS -->
-              <div class="form-row">
-
-                <div class="form-field">
-
-                  <label for="userName">
-                    Your Name *
-                  </label>
-
-                  <div class="input-box">
-
-                    <i class="fa-solid fa-user"></i>
-
-                    <input type="text" id="userName" name="name" placeholder="Enter your name" required />
-
-                  </div>
-
-                </div>
-
-
-                <div class="form-field">
-
-                  <label for="businessName">
-                    Business Name
-                  </label>
-
-                  <div class="input-box">
-
-                    <i class="fa-solid fa-building"></i>
-
-                    <input type="text" id="businessName" name="business" placeholder="Business name" />
-
-                  </div>
-
-                </div>
-
-              </div>
-
-
-              <!-- PHONE + EMAIL -->
-              <div class="form-row">
-
-                <div class="form-field">
-
-                  <label for="phone">
-                    Mobile Number *
-                  </label>
-
-                  <div class="input-box">
-
-                    <i class="fa-solid fa-phone"></i>
-
-                    <input type="tel" id="phone" name="phone" placeholder="Enter mobile number" required />
-
-                  </div>
-
-                </div>
-
-
-                <div class="form-field">
-
-                  <label for="email">
-                    Email Address *
-                  </label>
-
-                  <div class="input-box">
-
-                    <i class="fa-solid fa-envelope"></i>
-
-                    <input type="email" id="email" name="email" placeholder="Enter email address" required />
-
-                  </div>
-
-                </div>
-
-              </div>
-
-
-              <!-- MESSAGE -->
-              <div class="form-field">
-
-                <label for="message">
-                  Your Requirement *
-                </label>
-
-                <div class="input-box textarea-box">
-
-                  <i class="fa-solid fa-message"></i>
-
-                  <textarea id="message" name="message" rows="5" placeholder="Tell us about your requirement..."
-                    required></textarea>
-
-                </div>
-
-              </div>
-
-
-              <!-- SUBMIT -->
-              <button type="submit" class="form-submit">
-
-                <span>Send Enquiry</span>
-
-                <i class="fa-solid fa-arrow-right"></i>
-
-              </button>
-
-
-              <!-- STATUS -->
-              <div id="formMessage" class="form-message"></div>
-
-            </form>
-
-          </div>
-
-        </div>
-
+    </div>
+  </section>
+
+  <!-- =====================================================
+         WHAT WE OFFER
+    ====================================================== -->
+
+  <section class="service-offers">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="section-label"> WHAT WE OFFER </span>
+
+        <h2>
+          Solutions Designed
+          <span> For Your Business. </span>
+        </h2>
+
+        <p>Explore the professional solutions included in this service.</p>
       </div>
-    </section>
 
-    <!-- =================================================
-             CTA
-        ================================================== -->
+      <!-- JS WILL LOAD CARDS -->
 
-    <section class="service-detail-cta">
-      <div class="container">
-        <div class="service-detail-cta-box">
-          <div>
-            <span class="section-tag"> READY TO GROW? </span>
+      <div class="offer-grid" id="offerGrid"></div>
+    </div>
+  </section>
 
-            <h2>
-              Let's Build Something
-              <span>Great Together.</span>
-            </h2>
+  <!-- =====================================================
+         PROCESS SECTION
+    ====================================================== -->
 
-            <p>
-              Tell us about your requirements and our team will help you
-              choose the right solution.
-            </p>
-          </div>
+  <section class="service-process">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="section-label"> OUR PROCESS </span>
 
-          <a href="contact.html#contact-form" class="cta-btn">
-            Talk To Our Team
+        <h2>
+          Simple Process.
+          <span> Better Results. </span>
+        </h2>
+
+        <p>
+          We follow a clear and practical process to deliver better solutions.
+        </p>
+      </div>
+
+      <div class="process-grid" id="processGrid"></div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+         BENEFITS SECTION
+    ====================================================== -->
+
+  <section class="service-benefits">
+    <div class="container">
+      <div class="benefits-layout">
+        <!-- LEFT -->
+
+        <div class="benefits-content">
+          <span class="section-label"> WHY CHOOSE THIS SERVICE </span>
+
+          <h2 id="benefitsTitle">
+            Why Your Business Needs
+
+            <span> For Your Business. </span>
+          </h2>
+
+          <p id="benefitsDescription">
+            Professional consulting can help you make better decisions, reduce
+            inefficiencies and identify new opportunities for growth.
+          </p>
+
+          <a href="#serviceEnquiryForm" class="benefits-btn">
+            Get Started
 
             <i class="fa-solid fa-arrow-right"></i>
           </a>
         </div>
+
+        <!-- RIGHT -->
+
+        <div class="benefits-list" id="benefitsList"></div>
       </div>
-    </section>
+    </div>
+  </section>
 
-   
+  <!-- =====================================================
+         CTA SECTION
+    ====================================================== -->
 
-    <footer class="footer">
-      <div class="container">
-        <div class="footer-grid">
-          <!-- Company -->
-          <div class="footer-about">
-            <a href="index.html" class="footer-logo">
-              <div class="logo-placeholder">
-                <span>G</span>
-              </div>
+  <section class="service-cta">
+    <div class="container">
+      <div class="cta-content">
+        <div class="cta-icon">
+          <i class="fa-solid fa-rocket"></i>
+        </div>
 
-              <div class="logo-text">
-                <strong>GROW UP</strong>
-                <span>WITH RD</span>
-              </div>
+        <div class="cta-text">
+          <span> READY TO GET STARTED? </span>
+
+          <h2>
+            Let's Build Something
+            <strong> Better Together. </strong>
+          </h2>
+
+          <p>
+            Tell us about your business requirement and let's discuss how we
+            can help.
+          </p>
+        </div>
+
+        <a href="#serviceEnquiryForm" class="cta-btn">
+          Send Enquiry
+
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Company -->
+        <div class="footer-about">
+          <a href="index.html" class="footer-logo">
+            <div class="logo-placeholder">
+              <span>G</span>
+            </div>
+
+            <div class="logo-text">
+              <strong>GROW UP</strong>
+              <span>WITH RD</span>
+            </div>
+          </a>
+
+          <p>
+            Your trusted partner in transforming businesses into exceptional
+            brands.
+          </p>
+
+          <div class="social-links">
+            <a href="#" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
             </a>
 
-            <p>
-              Your trusted partner in transforming businesses into exceptional
-              brands.
-            </p>
+            <a href="#" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
 
-            <div class="social-links">
-              <a href="#" aria-label="Facebook">
-                <i class="fa-brands fa-facebook-f"></i>
-              </a>
+            <a href="#" aria-label="YouTube">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
 
-              <a href="#" aria-label="Instagram">
-                <i class="fa-brands fa-instagram"></i>
-              </a>
-
-              <a href="#" aria-label="YouTube">
-                <i class="fa-brands fa-youtube"></i>
-              </a>
-
-              <a href="#" aria-label="LinkedIn">
-                <i class="fa-brands fa-linkedin-in"></i>
-              </a>
-            </div>
-          </div>
-
-          <!-- Quick Links -->
-          <div class="footer-column">
-            <h3>Quick Links</h3>
-
-            <ul>
-              <li>
-                <a href="index.html"> Home </a>
-              </li>
-
-              <li>
-                <a href="about.html"> About Us </a>
-              </li>
-
-              <li>
-                <a href="services.html"> Services </a>
-              </li>
-
-              <li>
-                <a href="contact.html"> Contact Us </a>
-              </li>
-            </ul>
-          </div>
-
-          <!-- Services -->
-          <div class="footer-column">
-            <h3>Services</h3>
-
-            <ul>
-              <li>
-                <a href="services-details.html?service=digital-marketing">
-                  Digital Marketing
-                </a>
-              </li>
-
-              <li>
-                <a href="services-details.html?service=website-designing">
-                  Website Designing
-                </a>
-              </li>
-
-              <li>
-                <a href="services-details.html?service=data-analytics"> Data Analytics </a>
-              </li>
-
-              <li>
-                <a href="services-details.html?service=business-consulting">
-                  Business Consulting
-                </a>
-              </li>
-
-              <li>
-                <a href="services-details.html?service=leads-services"> Leads Services </a>
-              </li>
-            </ul>
-          </div>
-
-          <!-- Contact -->
-          <div class="footer-column footer-contact">
-            <h3>Contact Us</h3>
-
-            <div class="contact-item">
-              <i class="fa-solid fa-location-dot"></i>
-
-              <p>
-                Shop No. 32, 2nd Floor, Doaba Market, Opp. Bus Stand,
-                Jalandhar - 144001
-              </p>
-            </div>
-
-            <div class="contact-item">
-              <i class="fa-solid fa-phone"></i>
-
-              <a href="tel:+917696694229"> +91 7696694229 </a>
-            </div>
-
-            <div class="contact-item">
-              <i class="fa-solid fa-envelope"></i>
-
-              <a href="mailto:growupwithrohitdhiman@gmail.com">
-                growupwithrohitdhiman@gmail.com
-              </a>
-            </div>
+            <a href="#" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
           </div>
         </div>
 
-        <!-- Copyright -->
-        <div class="footer-bottom">
-          <p>© 2026 Grow Up With RD. All Rights Reserved.</p>
+        <!-- Quick Links -->
+        <div class="footer-column">
+          <h3>Quick Links</h3>
 
-          <p>Your Brand, Our Passion</p>
+          <ul>
+            <li>
+              <a href="index.html"> Home </a>
+            </li>
+
+            <li>
+              <a href="about.html"> About Us </a>
+            </li>
+
+            <li>
+              <a href="services.html"> Services </a>
+            </li>
+
+            <li>
+              <a href="contact.html"> Contact Us </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-column">
+          <h3>Services</h3>
+
+          <ul>
+            <li>
+              <a href="services-details.html?service=digital-marketing">
+                Digital Marketing
+              </a>
+            </li>
+
+            <li>
+              <a href="services-details.html?service=website-designing">
+                Website Designing
+              </a>
+            </li>
+
+            <li>
+              <a href="services-details.html?service=data-analytics"> Data Analytics </a>
+            </li>
+
+            <li>
+              <a href="services-details.html?service=business-consulting">
+                Business Consulting
+              </a>
+            </li>
+
+            <li>
+              <a href="services-details.html?service=leads-services"> Leads Services </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-column footer-contact">
+          <h3>Contact Us</h3>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+
+            <p>
+              Shop No. 32, 2nd Floor, Doaba Market, Opp. Bus Stand,
+              Jalandhar - 144001
+            </p>
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+
+            <a href="tel:+917696694229"> +91 7696694229 </a>
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+
+            <a href="mailto:growupwithrohitdhiman@gmail.com">
+              growupwithrohitdhiman@gmail.com
+            </a>
+          </div>
         </div>
       </div>
-    </footer>
-  </main>
 
-  <!-- JAVASCRIPT -->
+      <!-- Copyright -->
+      <div class="footer-bottom">
+        <p>© 2026 Grow Up With RD. All Rights Reserved.</p>
 
-  <script src="js/script.js"></script>
+        <p>Your Brand, Our Passion</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 
   <script src="js/services.js"></script>
 </body>

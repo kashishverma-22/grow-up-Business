@@ -1,26 +1,13 @@
-/* =========================================================
-   GROW UP WITH RD
-   SERVICE DETAILS JAVASCRIPT
-   12 SERVICES - SINGLE PAGE SYSTEM
-========================================================= */
-
 document.addEventListener("DOMContentLoaded", function () {
-  /* =====================================================
-       SERVICE DATABASE
-    ===================================================== */
+  /*  SERVICE DATABASE */
 
   const services = {
-    /* =================================================
-           01 BUSINESS CONSULTING
-        ================================================= */
+    /*  01 BUSINESS CONSULTING */
 
     "business-consulting": {
       number: "01",
-
       title: "Business Consulting",
-
       category: "Business Growth",
-
       icon: "fa-solid fa-chart-line",
 
       shortDescription:
@@ -32,7 +19,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
       overview: [
         "Our Business Consulting service helps businesses identify challenges, improve their processes and create practical strategies for sustainable growth.",
-
         "We work with you to understand your business goals, market position and opportunities so you can make better decisions with confidence.",
       ],
 
@@ -43,32 +29,27 @@ document.addEventListener("DOMContentLoaded", function () {
           description:
             "Develop clear strategies aligned with your business goals.",
         },
-
         {
           icon: "fa-solid fa-magnifying-glass-chart",
           title: "Business Analysis",
           description: "Identify strengths, weaknesses and opportunities.",
         },
-
         {
           icon: "fa-solid fa-lightbulb",
           title: "Growth Planning",
           description: "Create practical plans for long-term business growth.",
         },
-
         {
           icon: "fa-solid fa-chart-line",
           title: "Performance Improvement",
           description: "Improve business performance through better processes.",
         },
-
         {
           icon: "fa-solid fa-users",
           title: "Customer Strategy",
           description:
             "Understand customers and create stronger relationships.",
         },
-
         {
           icon: "fa-solid fa-compass",
           title: "Business Direction",
@@ -82,17 +63,14 @@ document.addEventListener("DOMContentLoaded", function () {
           title: "Understand",
           description: "We understand your business, goals and challenges.",
         },
-
         {
           title: "Analyze",
           description: "We study your current position and opportunities.",
         },
-
         {
           title: "Plan",
           description: "We create a practical strategy for your business.",
         },
-
         {
           title: "Grow",
           description: "We help you implement and improve the strategy.",
@@ -114,17 +92,12 @@ document.addEventListener("DOMContentLoaded", function () {
       ],
     },
 
-    /* =================================================
-           02 TELE CALLING
-        ================================================= */
+    /*  02 TELE CALLING */
 
     "tele-calling": {
       number: "02",
-
       title: "Tele Calling",
-
       category: "Customer Communication",
-
       icon: "fa-solid fa-phone-volume",
 
       shortDescription:
@@ -136,7 +109,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
       overview: [
         "Our Tele Calling service helps businesses communicate with potential and existing customers professionally.",
-
         "From lead follow-ups and customer enquiries to appointment confirmations, our calling support helps you maintain consistent communication.",
       ],
 
@@ -146,31 +118,26 @@ document.addEventListener("DOMContentLoaded", function () {
           title: "Outbound Calling",
           description: "Professional outbound calls to potential customers.",
         },
-
         {
           icon: "fa-solid fa-user-check",
           title: "Lead Follow-Up",
           description: "Consistent follow-up to improve lead conversion.",
         },
-
         {
           icon: "fa-solid fa-calendar-check",
           title: "Appointment Calling",
           description: "Schedule and confirm customer appointments.",
         },
-
         {
           icon: "fa-solid fa-headset",
           title: "Customer Support",
           description: "Professional communication with existing customers.",
         },
-
         {
           icon: "fa-solid fa-filter-circle-dollar",
           title: "Lead Qualification",
           description: "Identify and qualify potential customers.",
         },
-
         {
           icon: "fa-solid fa-comments",
           title: "Customer Communication",
@@ -184,17 +151,14 @@ document.addEventListener("DOMContentLoaded", function () {
           description:
             "Understand your target audience and calling requirements.",
         },
-
         {
           title: "Prepare",
           description: "Create calling scripts and communication guidelines.",
         },
-
         {
           title: "Connect",
           description: "Our team connects with customers professionally.",
         },
-
         {
           title: "Report",
           description: "Track calls, responses and follow-up requirements.",
@@ -216,17 +180,12 @@ document.addEventListener("DOMContentLoaded", function () {
       ],
     },
 
-    /* =================================================
-           03 DIGITAL MARKETING
-        ================================================= */
+    /*  03 DIGITAL MARKETING */
 
     "digital-marketing": {
       number: "03",
-
       title: "Digital Marketing",
-
       category: "Digital Growth",
-
       icon: "fa-solid fa-bullhorn",
 
       shortDescription:
@@ -238,7 +197,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
       overview: [
         "Our Digital Marketing solutions help businesses reach the right audience, increase online visibility and generate new opportunities.",
-
         "We combine different digital channels with strategic planning to create a stronger and more consistent online presence.",
       ],
 
@@ -249,31 +207,26 @@ document.addEventListener("DOMContentLoaded", function () {
           description:
             "Improve search visibility and reach customers organically.",
         },
-
         {
           icon: "fa-solid fa-bullhorn",
           title: "Online Advertising",
           description: "Reach targeted audiences through digital advertising.",
         },
-
         {
           icon: "fa-solid fa-chart-line",
           title: "Performance Marketing",
           description: "Focus marketing activities on measurable results.",
         },
-
         {
           icon: "fa-solid fa-globe",
           title: "Online Presence",
           description: "Build a professional and consistent digital presence.",
         },
-
         {
           icon: "fa-solid fa-users",
           title: "Audience Targeting",
           description: "Reach audiences that are relevant to your business.",
         },
-
         {
           icon: "fa-solid fa-chart-pie",
           title: "Campaign Analytics",
@@ -287,17 +240,14 @@ document.addEventListener("DOMContentLoaded", function () {
           description:
             "Understand your industry, competitors and target audience.",
         },
-
         {
           title: "Strategy",
           description: "Create a customized digital marketing strategy.",
         },
-
         {
           title: "Execute",
           description: "Launch and manage marketing campaigns.",
         },
-
         {
           title: "Optimize",
           description: "Analyze results and continuously improve performance.",
@@ -319,17 +269,12 @@ document.addEventListener("DOMContentLoaded", function () {
       ],
     },
 
-    /* =================================================
-           04 SOCIAL MEDIA PLANNING
-        ================================================= */
+    /* 04 SOCIAL MEDIA PLANNING */
 
     "social-media-planning": {
       number: "04",
-
       title: "Social Media Planning",
-
       category: "Social Media",
-
       icon: "fa-brands fa-instagram",
 
       shortDescription:
@@ -341,7 +286,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
       overview: [
         "We help businesses plan and manage their social media presence with clear strategies and engaging content ideas.",
-
         "Our approach focuses on consistency, audience engagement and creating a recognizable brand identity across social platforms.",
       ],
 
@@ -351,31 +295,26 @@ document.addEventListener("DOMContentLoaded", function () {
           title: "Content Calendar",
           description: "Plan social media content with an organized calendar.",
         },
-
         {
           icon: "fa-solid fa-pen",
           title: "Content Ideas",
           description: "Create relevant and engaging content ideas.",
         },
-
         {
           icon: "fa-solid fa-hashtag",
           title: "Hashtag Strategy",
           description: "Use relevant hashtags to improve content discovery.",
         },
-
         {
           icon: "fa-solid fa-users",
           title: "Audience Engagement",
           description: "Create strategies to improve audience interaction.",
         },
-
         {
           icon: "fa-solid fa-image",
           title: "Creative Planning",
           description: "Plan visuals and creative social media campaigns.",
         },
-
         {
           icon: "fa-solid fa-chart-line",
           title: "Social Analytics",
@@ -388,17 +327,14 @@ document.addEventListener("DOMContentLoaded", function () {
           title: "Research",
           description: "Understand your brand and target audience.",
         },
-
         {
           title: "Plan",
           description: "Create content themes and publishing schedules.",
         },
-
         {
           title: "Create",
           description: "Develop content ideas and creative campaigns.",
         },
-
         {
           title: "Improve",
           description: "Analyze performance and optimize the strategy.",
@@ -421,16 +357,13 @@ document.addEventListener("DOMContentLoaded", function () {
     },
 
     /* =================================================
-           05 DATA ANALYTICS
-        ================================================= */
+       05 DATA ANALYTICS
+    ================================================= */
 
     "data-analytics": {
       number: "05",
-
       title: "Data Analytics",
-
       category: "Business Intelligence",
-
       icon: "fa-solid fa-chart-pie",
 
       shortDescription:
@@ -442,7 +375,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
       overview: [
         "Our Data Analytics service helps businesses understand their data and use meaningful insights to make better decisions.",
-
         "We organize, analyze and interpret business information so you can identify trends, opportunities and areas that need improvement.",
       ],
 
@@ -452,31 +384,26 @@ document.addEventListener("DOMContentLoaded", function () {
           title: "Data Organization",
           description: "Organize business data into useful structures.",
         },
-
         {
           icon: "fa-solid fa-chart-column",
           title: "Data Analysis",
           description: "Analyze information to identify meaningful patterns.",
         },
-
         {
           icon: "fa-solid fa-chart-line",
           title: "Performance Tracking",
           description: "Monitor important business performance indicators.",
         },
-
         {
           icon: "fa-solid fa-magnifying-glass-chart",
           title: "Trend Analysis",
           description: "Identify trends and opportunities in your data.",
         },
-
         {
           icon: "fa-solid fa-table-columns",
           title: "Reports",
           description: "Create easy-to-understand business reports.",
         },
-
         {
           icon: "fa-solid fa-lightbulb",
           title: "Business Insights",
@@ -489,17 +416,14 @@ document.addEventListener("DOMContentLoaded", function () {
           title: "Collect",
           description: "Gather relevant business information and data.",
         },
-
         {
           title: "Clean",
           description: "Organize and prepare data for analysis.",
         },
-
         {
           title: "Analyze",
           description: "Identify patterns, trends and opportunities.",
         },
-
         {
           title: "Decide",
           description: "Use insights to support smarter decisions.",
@@ -522,16 +446,13 @@ document.addEventListener("DOMContentLoaded", function () {
     },
 
     /* =================================================
-           06 LEADS SERVICES
-        ================================================= */
+       06 LEADS SERVICES
+    ================================================= */
 
     "leads-services": {
       number: "06",
-
       title: "Leads Services",
-
       category: "Lead Generation",
-
       icon: "fa-solid fa-user-plus",
 
       shortDescription:
@@ -543,7 +464,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
       overview: [
         "Our Lead Services help businesses identify and reach potential customers who may be interested in their products or services.",
-
         "We focus on building a consistent flow of opportunities so your sales team can spend more time converting prospects.",
       ],
 
@@ -553,31 +473,26 @@ document.addEventListener("DOMContentLoaded", function () {
           title: "Lead Generation",
           description: "Find potential customers for your business.",
         },
-
         {
           icon: "fa-solid fa-filter",
           title: "Lead Qualification",
           description: "Identify leads that match your business requirements.",
         },
-
         {
           icon: "fa-solid fa-bullseye",
           title: "Target Audience",
           description: "Focus on audiences relevant to your business.",
         },
-
         {
           icon: "fa-solid fa-magnet",
           title: "Lead Campaigns",
           description: "Create campaigns designed to generate enquiries.",
         },
-
         {
           icon: "fa-solid fa-phone",
           title: "Lead Follow-Up",
           description: "Support consistent communication with prospects.",
         },
-
         {
           icon: "fa-solid fa-chart-line",
           title: "Lead Tracking",
@@ -590,17 +505,14 @@ document.addEventListener("DOMContentLoaded", function () {
           title: "Target",
           description: "Define the ideal customer for your business.",
         },
-
         {
           title: "Generate",
           description: "Create campaigns and strategies to attract leads.",
         },
-
         {
           title: "Qualify",
           description: "Filter leads according to your requirements.",
         },
-
         {
           title: "Convert",
           description: "Support your sales process with better opportunities.",
@@ -623,16 +535,13 @@ document.addEventListener("DOMContentLoaded", function () {
     },
 
     /* =================================================
-           07 WEBSITE DESIGNING
-        ================================================= */
+       07 WEBSITE DESIGNING
+    ================================================= */
 
     "website-designing": {
       number: "07",
-
       title: "Website Designing",
-
       category: "Web Development",
-
       icon: "fa-solid fa-laptop-code",
 
       shortDescription:
@@ -644,7 +553,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
       overview: [
         "We design modern and responsive websites that help businesses present their products, services and brand professionally online.",
-
         "Our websites are created with user experience, responsive design, performance and business goals in mind.",
       ],
 
@@ -654,31 +562,26 @@ document.addEventListener("DOMContentLoaded", function () {
           title: "UI Design",
           description: "Create attractive and professional website interfaces.",
         },
-
         {
           icon: "fa-solid fa-mobile-screen",
           title: "Responsive Design",
           description: "Websites that work smoothly across devices.",
         },
-
         {
           icon: "fa-solid fa-code",
           title: "Website Development",
           description: "Develop functional and reliable business websites.",
         },
-
         {
           icon: "fa-solid fa-gauge-high",
           title: "Performance",
           description: "Build websites with performance and usability in mind.",
         },
-
         {
           icon: "fa-solid fa-magnifying-glass",
           title: "SEO Friendly",
           description: "Structure websites with search visibility in mind.",
         },
-
         {
           icon: "fa-solid fa-shield-halved",
           title: "Website Support",
@@ -691,17 +594,14 @@ document.addEventListener("DOMContentLoaded", function () {
           title: "Discuss",
           description: "Understand your business and website requirements.",
         },
-
         {
           title: "Design",
           description: "Create the visual structure and user experience.",
         },
-
         {
           title: "Develop",
           description: "Convert the design into a functional website.",
         },
-
         {
           title: "Launch",
           description: "Test, optimize and launch your website.",
@@ -724,16 +624,13 @@ document.addEventListener("DOMContentLoaded", function () {
     },
 
     /* =================================================
-           08 CONTENT WRITING
-        ================================================= */
+       08 CONTENT WRITING
+    ================================================= */
 
     "content-writing": {
       number: "08",
-
       title: "Content Writing",
-
       category: "Creative Content",
-
       icon: "fa-solid fa-pen-nib",
 
       shortDescription:
@@ -745,7 +642,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
       overview: [
         "Good content helps businesses communicate their ideas, explain their services and connect with their audience.",
-
         "We create clear and engaging content designed around your brand, audience and marketing objectives.",
       ],
 
@@ -755,31 +651,26 @@ document.addEventListener("DOMContentLoaded", function () {
           title: "Website Content",
           description: "Professional content for business websites.",
         },
-
         {
           icon: "fa-solid fa-hashtag",
           title: "Social Media Content",
           description: "Engaging content for social platforms.",
         },
-
         {
           icon: "fa-solid fa-bullhorn",
           title: "Marketing Content",
           description: "Content designed to support marketing campaigns.",
         },
-
         {
           icon: "fa-solid fa-file-lines",
           title: "Business Writing",
           description: "Clear content for professional communication.",
         },
-
         {
           icon: "fa-solid fa-blog",
           title: "Blog Content",
           description: "Informative and useful blog content.",
         },
-
         {
           icon: "fa-solid fa-pen",
           title: "Brand Messaging",
@@ -792,17 +683,14 @@ document.addEventListener("DOMContentLoaded", function () {
           title: "Research",
           description: "Understand your brand, industry and audience.",
         },
-
         {
           title: "Plan",
           description: "Create content structure and messaging.",
         },
-
         {
           title: "Write",
           description: "Develop clear and engaging content.",
         },
-
         {
           title: "Refine",
           description: "Review and optimize the final content.",
@@ -825,16 +713,13 @@ document.addEventListener("DOMContentLoaded", function () {
     },
 
     /* =================================================
-           09 PHOTOGRAPHY
-        ================================================= */
+       09 PHOTOGRAPHY
+    ================================================= */
 
     photography: {
       number: "09",
-
       title: "Photography",
-
       category: "Creative Services",
-
       icon: "fa-solid fa-camera",
 
       shortDescription:
@@ -846,7 +731,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
       overview: [
         "High-quality visuals can make your products and brand more attractive and professional.",
-
         "Our photography services help businesses create useful visual assets for websites, catalogues, social media and marketing.",
       ],
 
@@ -856,31 +740,26 @@ document.addEventListener("DOMContentLoaded", function () {
           title: "Product Photography",
           description: "Professional images for your products.",
         },
-
         {
           icon: "fa-solid fa-building",
           title: "Business Photography",
           description: "Showcase your business and workplace professionally.",
         },
-
         {
           icon: "fa-solid fa-camera-retro",
           title: "Brand Photography",
           description: "Visual content that represents your brand.",
         },
-
         {
           icon: "fa-solid fa-image",
           title: "Marketing Visuals",
           description: "Create images for promotional campaigns.",
         },
-
         {
           icon: "fa-brands fa-instagram",
           title: "Social Media Images",
           description: "Professional images for social platforms.",
         },
-
         {
           icon: "fa-solid fa-folder-open",
           title: "Visual Assets",
@@ -893,17 +772,14 @@ document.addEventListener("DOMContentLoaded", function () {
           title: "Plan",
           description: "Understand the purpose and requirements.",
         },
-
         {
           title: "Prepare",
           description: "Prepare products, locations and concepts.",
         },
-
         {
           title: "Capture",
           description: "Create professional photographs.",
         },
-
         {
           title: "Deliver",
           description: "Prepare final images for your business use.",
@@ -926,16 +802,13 @@ document.addEventListener("DOMContentLoaded", function () {
     },
 
     /* =================================================
-           10 CATALOGUE DESIGNING
-        ================================================= */
+       10 CATALOGUE DESIGNING
+    ================================================= */
 
     "catalogue-designing": {
       number: "10",
-
       title: "Catalogue Designing",
-
       category: "Graphic Design",
-
       icon: "fa-solid fa-file-image",
 
       shortDescription:
@@ -947,7 +820,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
       overview: [
         "A well-designed catalogue helps customers understand your products and services quickly.",
-
         "We create clean and professional catalogue designs that organize product information, images and pricing in an attractive format.",
       ],
 
@@ -957,31 +829,26 @@ document.addEventListener("DOMContentLoaded", function () {
           title: "Catalogue Layout",
           description: "Create organized and professional catalogue layouts.",
         },
-
         {
           icon: "fa-solid fa-image",
           title: "Product Presentation",
           description: "Present products with attractive visuals.",
         },
-
         {
           icon: "fa-solid fa-font",
           title: "Typography",
           description: "Use professional typography for better readability.",
         },
-
         {
           icon: "fa-solid fa-palette",
           title: "Brand Design",
           description: "Maintain your brand colors and visual identity.",
         },
-
         {
           icon: "fa-solid fa-file-pdf",
           title: "Digital Catalogue",
           description: "Create catalogues suitable for digital sharing.",
         },
-
         {
           icon: "fa-solid fa-print",
           title: "Print Ready",
@@ -994,17 +861,14 @@ document.addEventListener("DOMContentLoaded", function () {
           title: "Collect",
           description: "Collect product details, images and information.",
         },
-
         {
           title: "Structure",
           description: "Organize products and content logically.",
         },
-
         {
           title: "Design",
           description: "Create the catalogue visual design.",
         },
-
         {
           title: "Deliver",
           description: "Prepare the final catalogue for use.",
@@ -1027,16 +891,13 @@ document.addEventListener("DOMContentLoaded", function () {
     },
 
     /* =================================================
-           11 ONLINE MARKETPLACE
-        ================================================= */
+       11 ONLINE MARKETPLACE
+    ================================================= */
 
     "online-marketplace": {
       number: "11",
-
       title: "Online Marketplace Handling",
-
       category: "E-Commerce Management",
-
       icon: "fa-solid fa-store",
 
       shortDescription:
@@ -1048,7 +909,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
       overview: [
         "Managing online marketplace operations can take significant time. Our support helps businesses organize their products, listings and online sales activities.",
-
         "We help maintain marketplace information so your products can be presented clearly and professionally.",
       ],
 
@@ -1058,31 +918,26 @@ document.addEventListener("DOMContentLoaded", function () {
           title: "Product Listing",
           description: "Create and maintain product listings.",
         },
-
         {
           icon: "fa-solid fa-image",
           title: "Product Content",
           description: "Manage product titles, descriptions and images.",
         },
-
         {
           icon: "fa-solid fa-tags",
           title: "Catalogue Management",
           description: "Organize products and marketplace catalogues.",
         },
-
         {
           icon: "fa-solid fa-cart-shopping",
           title: "Order Support",
           description: "Support marketplace order management processes.",
         },
-
         {
           icon: "fa-solid fa-chart-line",
           title: "Performance Tracking",
           description: "Monitor marketplace performance.",
         },
-
         {
           icon: "fa-solid fa-store",
           title: "Marketplace Management",
@@ -1095,17 +950,14 @@ document.addEventListener("DOMContentLoaded", function () {
           title: "Setup",
           description: "Understand your marketplace and product requirements.",
         },
-
         {
           title: "Organize",
           description: "Prepare products, images and listing information.",
         },
-
         {
           title: "Manage",
           description: "Maintain marketplace listings and information.",
         },
-
         {
           title: "Improve",
           description: "Monitor performance and identify improvements.",
@@ -1128,16 +980,13 @@ document.addEventListener("DOMContentLoaded", function () {
     },
 
     /* =================================================
-           12 GOVERNMENT TRADE PORTAL
-        ================================================= */
+       12 GOVERNMENT TRADE PORTAL
+    ================================================= */
 
     "government-trade-portal": {
       number: "12",
-
       title: "Government Trade Portal Handling",
-
       category: "Business Portal Support",
-
       icon: "fa-solid fa-building-columns",
 
       shortDescription:
@@ -1149,7 +998,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
       overview: [
         "Online government and trade portals can involve multiple digital processes and documentation requirements.",
-
         "We provide practical assistance with portal-related business processes so you can manage digital requirements more efficiently.",
       ],
 
@@ -1159,32 +1007,27 @@ document.addEventListener("DOMContentLoaded", function () {
           title: "Portal Assistance",
           description: "Support with online government and trade portals.",
         },
-
         {
           icon: "fa-solid fa-file-lines",
           title: "Document Support",
           description:
             "Help organize information required for portal processes.",
         },
-
         {
           icon: "fa-solid fa-upload",
           title: "Online Submission",
           description: "Assistance with digital submission processes.",
         },
-
         {
           icon: "fa-solid fa-user-gear",
           title: "Account Support",
           description: "Support with portal account-related processes.",
         },
-
         {
           icon: "fa-solid fa-list-check",
           title: "Process Guidance",
           description: "Guidance through relevant digital procedures.",
         },
-
         {
           icon: "fa-solid fa-headset",
           title: "Digital Assistance",
@@ -1197,17 +1040,14 @@ document.addEventListener("DOMContentLoaded", function () {
           title: "Understand",
           description: "Understand the portal requirement and business need.",
         },
-
         {
           title: "Prepare",
           description: "Organize the required information and documents.",
         },
-
         {
           title: "Process",
           description: "Assist with the relevant online process.",
         },
-
         {
           title: "Complete",
           description: "Review the process and complete the required steps.",
@@ -1231,16 +1071,12 @@ document.addEventListener("DOMContentLoaded", function () {
   };
 
   /* =====================================================
-       GET SERVICE FROM URL
-    ===================================================== */
+     GET SERVICE FROM URL
+  ===================================================== */
 
   const urlParams = new URLSearchParams(window.location.search);
 
   let serviceKey = urlParams.get("service");
-
-  /* =====================================================
-       DEFAULT SERVICE
-    ===================================================== */
 
   if (!serviceKey || !services[serviceKey]) {
     serviceKey = "business-consulting";
@@ -1249,10 +1085,11 @@ document.addEventListener("DOMContentLoaded", function () {
   const service = services[serviceKey];
 
   /* =====================================================
-       ELEMENTS
-    ===================================================== */
+     ELEMENTS
+  ===================================================== */
 
   const heroIcon = document.getElementById("heroIcon");
+
   const heroBigIcon = document.getElementById("heroBigIcon");
 
   const heroCategory = document.getElementById("heroCategory");
@@ -1283,133 +1120,153 @@ document.addEventListener("DOMContentLoaded", function () {
 
   const benefitsList = document.getElementById("benefitsList");
 
-  /* =====================================================
-       UPDATE PAGE TITLE
-    ===================================================== */
+  /*  UPDATE PAGE TITLE */
 
   document.title = `${service.title} | Grow Up With RD`;
 
   /* =====================================================
-       HERO
-    ===================================================== */
+     HERO
+  ===================================================== */
 
-  heroIcon.className = service.icon;
+  if (heroIcon) {
+    heroIcon.className = service.icon;
+  }
 
-  heroBigIcon.className = service.icon;
+  if (heroBigIcon) {
+    heroBigIcon.className = service.icon;
+  }
 
-  heroCategory.textContent = service.category;
+  if (heroCategory) {
+    heroCategory.textContent = service.category;
+  }
 
-  serviceTitle.textContent = service.title;
+  if (serviceTitle) {
+    serviceTitle.textContent = service.title;
+  }
 
-  heroDescription.textContent = service.shortDescription;
+  if (heroDescription) {
+    heroDescription.textContent = service.shortDescription;
+  }
 
-  breadcrumbTitle.textContent = service.title;
-
-  /* =====================================================
-       OVERVIEW
-    ===================================================== */
-
-  overviewTitle.innerHTML = `${service.overviewTitle}
-         <span>${service.overviewHighlight}</span>`;
-
-  overviewContent.innerHTML = service.overview
-    .map((paragraph) => `<p>${paragraph}</p>`)
-    .join("");
-
-  overviewIcon.className = service.icon;
-
-  overviewNumber.textContent = service.number;
-
-  overviewCardTitle.textContent = service.title;
+  if (breadcrumbTitle) {
+    breadcrumbTitle.textContent = service.title;
+  }
 
   /* =====================================================
-       OFFERS
-    ===================================================== */
+     OVERVIEW
+  ===================================================== */
 
-  offerGrid.innerHTML = service.offers
-    .map((offer) => {
-      return `
+  if (overviewTitle) {
+    overviewTitle.innerHTML = `
+            ${service.overviewTitle}
+            <span>${service.overviewHighlight}</span>
+        `;
+  }
 
-                    <article class="offer-card">
+  if (overviewContent) {
+    overviewContent.innerHTML = service.overview
+      .map((paragraph) => `<p>${paragraph}</p>`)
+      .join("");
+  }
 
-                        <div class="offer-icon">
+  if (overviewIcon) {
+    overviewIcon.className = service.icon;
+  }
 
-                            <i class="${offer.icon}"></i>
+  if (overviewNumber) {
+    overviewNumber.textContent = service.number;
+  }
+
+  if (overviewCardTitle) {
+    overviewCardTitle.textContent = service.title;
+  }
+
+  /* =====================================================
+     OFFERS
+  ===================================================== */
+
+  if (offerGrid) {
+    offerGrid.innerHTML = service.offers
+      .map(
+        (offer) => `<article class="offer-card">
+                      <div class="offer-icon">
+                        <i class="${offer.icon}"></i>
+                      </div>
+                      <h3>
+                        ${offer.title}
+                      </h3>
+                      <p>
+                        ${offer.description}
+                      </p>
+                    </article>  `,
+      )
+      .join("");
+  }
+
+  /* =====================================================
+     PROCESS
+  ===================================================== */
+
+  if (processGrid) {
+    processGrid.innerHTML = service.process
+      .map(
+        (step, index) => `
+                        <article class="process-card">
+
+                            <div class="process-number">
+                                ${String(index + 1).padStart(2, "0")}
+                            </div>
+
+                            <h3>
+                                ${step.title}
+                            </h3>
+
+                            <p>
+                                ${step.description}
+                            </p>
+
+                        </article>
+                    `,
+      )
+      .join("");
+  }
+
+  /* =====================================================
+     BENEFITS
+  ===================================================== */
+
+  if (benefitsTitle) {
+    benefitsTitle.innerHTML = `
+            ${service.benefitsTitle}
+            <span>For Your Business.</span>
+        `;
+  }
+
+  if (benefitsDescription) {
+    benefitsDescription.textContent = service.benefitsDescription;
+  }
+
+  if (benefitsList) {
+    benefitsList.innerHTML = service.benefits
+      .map(
+        (benefit) => `
+                        <div class="benefit-item">
+
+                            <i class="fa-solid fa-check"></i>
+
+                            <h3>
+                                ${benefit}
+                            </h3>
 
                         </div>
-
-                        <h3>
-                            ${offer.title}
-                        </h3>
-
-                        <p>
-                            ${offer.description}
-                        </p>
-
-                    </article>
-
-                `;
-    })
-    .join("");
+                    `,
+      )
+      .join("");
+  }
 
   /* =====================================================
-       PROCESS
-    ===================================================== */
-
-  processGrid.innerHTML = service.process
-    .map((step, index) => {
-      return `
-
-                    <article class="process-card">
-
-                        <div class="process-number">
-                            0${index + 1}
-                        </div>
-
-                        <h3>
-                            ${step.title}
-                        </h3>
-
-                        <p>
-                            ${step.description}
-                        </p>
-
-                    </article>
-
-                `;
-    })
-    .join("");
-
-  /* =====================================================
-       BENEFITS
-    ===================================================== */
-
-  benefitsTitle.innerHTML = `${service.benefitsTitle}
-         <span>For Your Business.</span>`;
-
-  benefitsDescription.textContent = service.benefitsDescription;
-
-  benefitsList.innerHTML = service.benefits
-    .map((benefit) => {
-      return `
-
-                    <div class="benefit-item">
-
-                        <i class="fa-solid fa-check"></i>
-
-                        <h3>
-                            ${benefit}
-                        </h3>
-
-                    </div>
-
-                `;
-    })
-    .join("");
-
-  /* =====================================================
-       MOBILE NAVIGATION
-    ===================================================== */
+     MOBILE NAVIGATION
+  ===================================================== */
 
   const menuToggle = document.getElementById("menuToggle");
 
@@ -1421,39 +1278,47 @@ document.addEventListener("DOMContentLoaded", function () {
 
       const icon = menuToggle.querySelector("i");
 
+      if (!icon) return;
+
       if (navMenu.classList.contains("active")) {
         icon.classList.remove("fa-bars");
-
         icon.classList.add("fa-xmark");
       } else {
         icon.classList.remove("fa-xmark");
-
         icon.classList.add("fa-bars");
       }
     });
   }
 
   /* =====================================================
-       MOBILE DROPDOWN
-    ===================================================== */
+     MOBILE DROPDOWN
+  ===================================================== */
 
-  const dropdown = document.querySelector(".dropdown");
+  const dropdowns = document.querySelectorAll(".dropdown");
 
-  const dropdownToggle = document.querySelector(".dropdown-toggle");
+  dropdowns.forEach(function (dropdown) {
+    const dropdownToggle = dropdown.querySelector(".dropdown-toggle");
 
-  if (dropdown && dropdownToggle) {
+    if (!dropdownToggle) return;
+
     dropdownToggle.addEventListener("click", function (event) {
       if (window.innerWidth <= 992) {
         event.preventDefault();
 
+        dropdowns.forEach(function (otherDropdown) {
+          if (otherDropdown !== dropdown) {
+            otherDropdown.classList.remove("active");
+          }
+        });
+
         dropdown.classList.toggle("active");
       }
     });
-  }
+  });
 
   /* =====================================================
-       CLOSE MOBILE MENU ON LINK CLICK
-    ===================================================== */
+     CLOSE MOBILE MENU ON LINK CLICK
+  ===================================================== */
 
   const navLinks = document.querySelectorAll(
     ".nav-menu a:not(.dropdown-toggle)",
@@ -1461,289 +1326,373 @@ document.addEventListener("DOMContentLoaded", function () {
 
   navLinks.forEach(function (link) {
     link.addEventListener("click", function () {
-      if (window.innerWidth <= 992) {
+      if (window.innerWidth <= 992 && navMenu) {
         navMenu.classList.remove("active");
+
+        dropdowns.forEach(function (dropdown) {
+          dropdown.classList.remove("active");
+        });
 
         if (menuToggle) {
           const icon = menuToggle.querySelector("i");
 
+          if (icon) {
+            icon.classList.remove("fa-xmark");
+
+            icon.classList.add("fa-bars");
+          }
+        }
+      }
+    });
+  });
+
+  /* =====================================================
+     CLOSE MOBILE MENU ON OUTSIDE CLICK
+  ===================================================== */
+
+  document.addEventListener("click", function (event) {
+    if (!navMenu || !menuToggle) return;
+
+    const clickedInsideMenu = navMenu.contains(event.target);
+
+    const clickedToggle = menuToggle.contains(event.target);
+
+    if (
+      window.innerWidth <= 992 &&
+      navMenu.classList.contains("active") &&
+      !clickedInsideMenu &&
+      !clickedToggle
+    ) {
+      navMenu.classList.remove("active");
+
+      dropdowns.forEach(function (dropdown) {
+        dropdown.classList.remove("active");
+      });
+
+      const icon = menuToggle.querySelector("i");
+
+      if (icon) {
+        icon.classList.remove("fa-xmark");
+
+        icon.classList.add("fa-bars");
+      }
+    }
+  });
+
+  /* =====================================================
+     RESET MOBILE MENU ON DESKTOP
+  ===================================================== */
+
+  window.addEventListener("resize", function () {
+    if (window.innerWidth > 992) {
+      if (navMenu) {
+        navMenu.classList.remove("active");
+      }
+
+      dropdowns.forEach(function (dropdown) {
+        dropdown.classList.remove("active");
+      });
+
+      if (menuToggle) {
+        const icon = menuToggle.querySelector("i");
+
+        if (icon) {
           icon.classList.remove("fa-xmark");
 
           icon.classList.add("fa-bars");
         }
       }
-    });
+    }
   });
-});
 
-/* =========================================================
-   SERVICE ENQUIRY FORM
-   ========================================================= */
-
-document.addEventListener("DOMContentLoaded", function () {
   /* =====================================================
      EMAILJS CONFIGURATION
-     ===================================================== */
+  ===================================================== */
 
-  emailjs.init({
-    publicKey: "YOUR_PUBLIC_KEY",
-  });
+  const EMAILJS_PUBLIC_KEY = "YOUR_PUBLIC_KEY";
 
   const SERVICE_ID = "YOUR_SERVICE_ID";
+
   const TEMPLATE_ID = "YOUR_TEMPLATE_ID";
 
   /* =====================================================
-     GET CURRENT SERVICE
-     ===================================================== */
+     INITIALIZE EMAILJS
+  ===================================================== */
 
-  const urlParams = new URLSearchParams(window.location.search);
-
-  let serviceKey = urlParams.get("service");
-
-  if (!serviceKey || !services[serviceKey]) {
-    serviceKey = "business-consulting";
+  if (typeof emailjs !== "undefined") {
+    emailjs.init({
+      publicKey: EMAILJS_PUBLIC_KEY,
+    });
+  } else {
+    console.error("EmailJS library is not loaded.");
   }
 
-  const currentService = services[serviceKey];
-
   /* =====================================================
-     FORM
-     ===================================================== */
+     SERVICE ENQUIRY FORM
+  ===================================================== */
 
   const serviceForm = document.getElementById("serviceEnquiryForm");
 
-  if (!serviceForm) {
-    return;
-  }
+  if (serviceForm) {
+    /* =================================================
+       FORM ELEMENTS
+    ================================================= */
 
-  /* =====================================================
-     FORM ELEMENTS
-     ===================================================== */
+    const nameInput = document.getElementById("userName");
 
-  const nameInput = document.getElementById("userName");
-  const businessInput = document.getElementById("businessName");
-  const phoneInput = document.getElementById("userPhone");
-  const emailInput = document.getElementById("userEmail");
-  const messageInput = document.getElementById("userMessage");
+    const businessInput = document.getElementById("businessName");
 
-  const serviceInput = document.getElementById("serviceName");
-  const formNameInput = document.getElementById("formName");
+    const phoneInput = document.getElementById("userPhone");
 
-  const submitBtn = serviceForm.querySelector('button[type="submit"]');
+    const emailInput = document.getElementById("userEmail");
 
-  /* =====================================================
-     AUTOMATIC SERVICE NAME
-     ===================================================== */
+    const messageInput = document.getElementById("userMessage");
 
-  if (serviceInput) {
-    serviceInput.value = currentService.title;
-  }
+    const serviceInput = document.getElementById("serviceName");
 
-  if (formNameInput) {
-    formNameInput.value = currentService.title + " Enquiry";
-  }
+    const formNameInput = document.getElementById("formName");
 
-  /* =====================================================
-     SHOW SERVICE NAME ON FORM
-     ===================================================== */
+    const serviceDisplay = document.getElementById("serviceDisplay");
 
-  const serviceDisplay = document.getElementById("serviceDisplay");
+    const submitBtn = serviceForm.querySelector('button[type="submit"]');
 
-  if (serviceDisplay) {
-    serviceDisplay.textContent = currentService.title;
-  }
+    /* =================================================
+       AUTOMATIC SERVICE NAME
+    ================================================= */
 
-  /* =====================================================
-     FORM SUBMIT
-     ===================================================== */
-
-  serviceForm.addEventListener("submit", function (event) {
-    event.preventDefault();
-
-    /* ================================================
-       GET VALUES
-       ================================================ */
-
-    const userName = nameInput ? nameInput.value.trim() : "";
-
-    const businessName = businessInput ? businessInput.value.trim() : "";
-
-    const userPhone = phoneInput ? phoneInput.value.trim() : "";
-
-    const userEmail = emailInput ? emailInput.value.trim() : "";
-
-    const userMessage = messageInput ? messageInput.value.trim() : "";
-
-    /* ================================================
-       BASIC VALIDATION
-       ================================================ */
-
-    if (!userName) {
-      alert("Please enter your name.");
-      if (nameInput) nameInput.focus();
-      return;
+    if (serviceInput) {
+      serviceInput.value = service.title;
     }
 
-    if (!userPhone) {
-      alert("Please enter your mobile number.");
-      if (phoneInput) phoneInput.focus();
-      return;
+    if (formNameInput) {
+      formNameInput.value = `${service.title} Enquiry`;
     }
 
-    if (!userEmail) {
-      alert("Please enter your email address.");
-      if (emailInput) emailInput.focus();
-      return;
+    if (serviceDisplay) {
+      serviceDisplay.textContent = service.title;
     }
 
-    /* ================================================
-       EMAIL VALIDATION
-       ================================================ */
+    /* =================================================
+       FORM SUBMIT
+    ================================================= */
 
-    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    serviceForm.addEventListener("submit", function (event) {
+      event.preventDefault();
 
-    if (!emailPattern.test(userEmail)) {
-      alert("Please enter a valid email address.");
-      if (emailInput) emailInput.focus();
-      return;
-    }
+      /* =========================================
+           GET VALUES
+        ========================================= */
 
-    /* ================================================
-       PHONE VALIDATION
-       ================================================ */
+      const userName = nameInput ? nameInput.value.trim() : "";
 
-    const phonePattern = /^[0-9+\-\s()]{7,20}$/;
+      const businessName = businessInput ? businessInput.value.trim() : "";
 
-    if (!phonePattern.test(userPhone)) {
-      alert("Please enter a valid mobile number.");
-      if (phoneInput) phoneInput.focus();
-      return;
-    }
+      const userPhone = phoneInput ? phoneInput.value.trim() : "";
 
-    /* ================================================
-       BUTTON LOADING
-       ================================================ */
+      const userEmail = emailInput ? emailInput.value.trim() : "";
 
-    const originalButtonText = submitBtn ? submitBtn.innerHTML : "";
+      const userMessage = messageInput ? messageInput.value.trim() : "";
 
-    if (submitBtn) {
-      submitBtn.disabled = true;
+      /* =========================================
+           BASIC VALIDATION
+        ========================================= */
 
-      submitBtn.innerHTML =
-        '<i class="fa-solid fa-spinner fa-spin"></i> Sending...';
-    }
-
-    /* ================================================
-       EMAILJS TEMPLATE PARAMETERS
-       ================================================ */
-
-    const templateParams = {
-      /* Current Service */
-
-      form_name: currentService.title + " Enquiry",
-
-      service_name: currentService.title,
-
-      service_category: currentService.category,
-
-      service_number: currentService.number,
-
-      /* Customer Details */
-
-      user_name: userName,
-
-      name: userName,
-
-      business: businessName,
-
-      business_name: businessName,
-
-      user_phone: userPhone,
-
-      phone: userPhone,
-
-      user_email: userEmail,
-
-      email: userEmail,
-
-      message: userMessage,
-
-      /* Extra Information */
-
-      service: currentService.title,
-
-      page_url: window.location.href,
-
-      date: new Date().toLocaleString("en-IN"),
-    };
-
-    /* ================================================
-       SEND EMAIL
-       ================================================ */
-
-    emailjs
-      .send(SERVICE_ID, TEMPLATE_ID, templateParams)
-
-      .then(function (response) {
-        console.log("SUCCESS!", response.status, response.text);
-
-        /* ============================================
-           SUCCESS MESSAGE
-           ============================================ */
-
-        alert(
-          "Thank you! Your enquiry for " +
-            currentService.title +
-            " has been sent successfully. Our team will contact you soon.",
-        );
-
-        /* ============================================
-           RESET FORM
-           ============================================ */
-
-        serviceForm.reset();
-
-        /* ============================================
-           RESTORE SERVICE NAME AFTER RESET
-           ============================================ */
-
-        if (serviceInput) {
-          serviceInput.value = currentService.title;
+      if (!userName) {
+        if (nameInput) {
+          nameInput.focus();
         }
 
-        if (formNameInput) {
-          formNameInput.value = currentService.title + " Enquiry";
+        return;
+      }
+
+      if (!userPhone) {
+        if (phoneInput) {
+          phoneInput.focus();
         }
 
-        /* ============================================
-           RESTORE BUTTON
-           ============================================ */
+        return;
+      }
 
-        if (submitBtn) {
-          submitBtn.disabled = false;
-
-          submitBtn.innerHTML = originalButtonText;
+      if (!userEmail) {
+        if (emailInput) {
+          emailInput.focus();
         }
-      })
 
-      /* ================================================
-         ERROR
-         ================================================ */
+        return;
+      }
 
-      .catch(function (error) {
-        console.error("EMAILJS ERROR:", error);
+      /* =========================================
+           EMAIL VALIDATION
+        ========================================= */
 
-        alert("Sorry! Your enquiry could not be sent. Please try again.");
+      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-        /* ============================================
-           RESTORE BUTTON
-           ============================================ */
+      if (!emailPattern.test(userEmail)) {
 
-        if (submitBtn) {
-          submitBtn.disabled = false;
-
-          submitBtn.innerHTML = originalButtonText;
+        if (emailInput) {
+          emailInput.focus();
         }
-      });
-  });
+
+        return;
+      }
+
+      /* =========================================
+           PHONE VALIDATION
+        ========================================= */
+
+      const phonePattern = /^[0-9+\-\s()]{7,20}$/;
+
+      if (!phonePattern.test(userPhone)) {
+        if (phoneInput) {
+          phoneInput.focus();
+        }
+
+        return;
+      }
+
+      /* =========================================
+           EMAILJS CHECK
+        ========================================= */
+
+      if (typeof emailjs === "undefined") {
+        return;
+      }
+
+      /* =========================================
+           BUTTON LOADING
+        ========================================= */
+
+      const originalButtonText = submitBtn
+        ? submitBtn.innerHTML
+        : "Send Enquiry";
+
+      if (submitBtn) {
+        submitBtn.disabled = true;
+
+        submitBtn.innerHTML = `
+                        <i class="fa-solid fa-spinner fa-spin"></i>
+                        Sending...
+                    `;
+      }
+
+      /* =========================================
+           EMAILJS TEMPLATE PARAMETERS
+        ========================================= */
+
+      const templateParams = {
+        /* ==============================
+             SERVICE INFORMATION
+          ============================== */
+
+        form_name: `${service.title} Enquiry`,
+
+        service_name: service.title,
+
+        service_category: service.category,
+
+        service_number: service.number,
+
+        /* ==============================
+             CUSTOMER INFORMATION
+          ============================== */
+
+        user_name: userName,
+
+        name: userName,
+
+        business: businessName,
+
+        business_name: businessName,
+
+        user_phone: userPhone,
+
+        phone: userPhone,
+
+        user_email: userEmail,
+
+        email: userEmail,
+
+        message: userMessage,
+
+        /* ==============================
+             EXTRA INFORMATION
+          ============================== */
+
+        service: service.title,
+
+        page_url: window.location.href,
+
+        date: new Date().toLocaleString("en-IN"),
+      };
+
+      console.log("EmailJS Template Params:", templateParams);
+
+      /* =========================================
+           SEND EMAIL
+        ========================================= */
+
+      emailjs
+        .send(SERVICE_ID, TEMPLATE_ID, templateParams)
+
+        .then(function (response) {
+          console.log("EMAILJS SUCCESS:", response.status, response.text);
+
+          /* ==============================
+                 SUCCESS MESSAGE
+              ============================== */
+
+          alert(
+            `Thank you! Your enquiry for ${service.title} has been sent successfully. Our team will contact you soon.`,
+          );
+
+          serviceForm.reset();
+
+          /* ==============================
+                 RESTORE SERVICE
+              ============================== */
+
+          if (serviceInput) {
+            serviceInput.value = service.title;
+          }
+
+          if (formNameInput) {
+            formNameInput.value = `${service.title} Enquiry`;
+          }
+
+          if (serviceDisplay) {
+            serviceDisplay.textContent = service.title;
+          }
+
+          /* ==============================
+                 RESTORE BUTTON
+              ============================== */
+
+          if (submitBtn) {
+            submitBtn.disabled = false;
+
+            submitBtn.innerHTML = originalButtonText;
+          }
+        })
+
+        .catch(function (error) {
+          console.error("EMAILJS ERROR:", error);
+
+          /* ==============================
+                 ERROR MESSAGE
+              ============================== */
+
+          alert("Sorry! Your enquiry could not be sent. Please try again.");
+
+          /* ==============================
+                 RESTORE BUTTON
+              ============================== */
+
+          if (submitBtn) {
+            submitBtn.disabled = false;
+
+            submitBtn.innerHTML = originalButtonText;
+          }
+        });
+    });
+  }
 });
