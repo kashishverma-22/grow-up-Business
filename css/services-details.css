@@ -3449,6 +3449,13 @@ html {
 
     scroll-margin-top: 80px;
   }
+
+  /* The enquiry form sits below the hero content on mobile.  Leave enough
+     space above its anchor so the service title and description are not
+     hidden when a "Get Started" button scrolls to the form. */
+  #serviceEnquiryForm {
+    scroll-margin-top: 700px;
+  }
 }
 
 
@@ -3472,6 +3479,10 @@ html {
   .service-cta {
 
     scroll-margin-top: 75px;
+  }
+
+  #serviceEnquiryForm {
+    scroll-margin-top: 680px;
   }
 }
 
