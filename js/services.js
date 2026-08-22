@@ -1084,6 +1084,11 @@ document.addEventListener("DOMContentLoaded", function () {
 
   const service = services[serviceKey];
 
+  const websitePricing = document.getElementById("websitePricing");
+  if (websitePricing && serviceKey === "website-designing") {
+    websitePricing.hidden = false;
+  }
+
   /* =====================================================
      ELEMENTS
   ===================================================== */
