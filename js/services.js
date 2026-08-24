@@ -1138,6 +1138,11 @@ document.addEventListener("DOMContentLoaded", function () {
     websitePricing.hidden = false;
   }
 
+  const cfoPricing = document.getElementById("cfoPricing");
+  if (cfoPricing && serviceKey === "virtual-cfo") {
+    cfoPricing.hidden = false;
+  }
+
   /* =====================================================
      ELEMENTS
   ===================================================== */
