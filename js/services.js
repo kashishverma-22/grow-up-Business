@@ -1068,6 +1068,55 @@ document.addEventListener("DOMContentLoaded", function () {
         "Time Saving",
       ],
     },
+
+    /*  13 VIRTUAL CFO */
+    "virtual-cfo": {
+      number: "13",
+      title: "Virtual CFO",
+      category: "Financial Strategy",
+      icon: "fa-solid fa-chart-pie",
+
+      shortDescription:
+        "Get the financial direction of an experienced CFO without the cost of a full-time hire—built around your business goals and growth stage.",
+
+      overviewTitle: "Make Confident Decisions With",
+      overviewHighlight: "Financial Clarity.",
+
+      overview: [
+        "Our Virtual CFO service gives founders and growing businesses a clear view of their financial health, cash flow and future requirements.",
+        "We turn financial information into practical insights, planning support and regular guidance so you can focus on running and growing your business.",
+      ],
+
+      offers: [
+        { icon: "fa-solid fa-chart-line", title: "Financial Planning", description: "Create practical budgets, forecasts and growth plans." },
+        { icon: "fa-solid fa-wallet", title: "Cash Flow Management", description: "Track cash movement and plan for upcoming needs." },
+        { icon: "fa-solid fa-file-invoice-dollar", title: "Management Reporting", description: "Receive clear reports that make performance easy to understand." },
+        { icon: "fa-solid fa-bullseye", title: "Profitability Analysis", description: "Identify where margins can improve and costs can be managed." },
+        { icon: "fa-solid fa-handshake", title: "Fundraising Readiness", description: "Prepare financial information for lenders and investors." },
+        { icon: "fa-solid fa-compass", title: "Strategic Guidance", description: "Get a finance-focused perspective for important business decisions." },
+      ],
+
+      process: [
+        { title: "Assess", description: "Review your business model, numbers and current priorities." },
+        { title: "Plan", description: "Set budgets, targets and a financial roadmap." },
+        { title: "Monitor", description: "Track performance through regular reports and reviews." },
+        { title: "Guide", description: "Use insights to support confident, timely decisions." },
+      ],
+
+      benefitsTitle: "Bring Financial Leadership To Your Business",
+
+      benefitsDescription:
+        "A Virtual CFO helps you stay prepared, understand your numbers and build a stronger financial foundation for growth.",
+
+      benefits: [
+        "Clear Financial Visibility",
+        "Better Cash Flow Control",
+        "Smarter Growth Decisions",
+        "Regular Performance Insights",
+        "Cost and Profitability Focus",
+        "Flexible Expert Support",
+      ],
+    },
   };
 
   /* =====================================================
