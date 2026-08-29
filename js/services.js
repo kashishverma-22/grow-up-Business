@@ -1069,9 +1069,58 @@ document.addEventListener("DOMContentLoaded", function () {
       ],
     },
 
-    /*  13 VIRTUAL CFO */
-    "virtual-cfo": {
+    /*  13 LOAN SERVICE */
+    "loan-service": {
       number: "13",
+      title: "Loan Service",
+      category: "Financial Support",
+      icon: "fa-solid fa-sack-dollar",
+
+      shortDescription:
+        "Get tailored loan guidance and support to access the right funding options for your business or financial goals.",
+
+      overviewTitle: "Access Growth With",
+      overviewHighlight: "Right Loan Guidance.",
+
+      overview: [
+        "Our Loan Service helps individuals and businesses understand the right financing options based on their goals, profile and repayment capacity.",
+        "We simplify the process by aligning your requirement with suitable loan solutions and giving you practical guidance at each stage.",
+      ],
+
+      offers: [
+        { icon: "fa-solid fa-hand-holding-dollar", title: "Loan Guidance", description: "Understand which loan option fits your requirement best." },
+        { icon: "fa-solid fa-file-contract", title: "Documentation Support", description: "Prepare the right documents and application information." },
+        { icon: "fa-solid fa-calculator", title: "Eligibility Review", description: "Check your profile and repayment readiness before applying." },
+        { icon: "fa-solid fa-building-columns", title: "Business Funding", description: "Explore financing options for business growth and expansion." },
+        { icon: "fa-solid fa-chart-line", title: "Financial Planning", description: "Align your funding decision with future business plans." },
+        { icon: "fa-solid fa-check-double", title: "Application Support", description: "Move forward through a clearer, more structured process." },
+      ],
+
+      process: [
+        { title: "Assess", description: "Understand your requirement, profile and loan objective." },
+        { title: "Review", description: "Assess eligibility, documentation and suitable options." },
+        { title: "Guide", description: "Receive practical guidance on the next steps." },
+        { title: "Support", description: "Move forward with a more informed and structured application process." },
+      ],
+
+      benefitsTitle: "Make Funding Decisions With Confidence",
+
+      benefitsDescription:
+        "A well-guided loan process helps you choose the right financial solution and avoid unnecessary delays or confusion.",
+
+      benefits: [
+        "Right Loan Match",
+        "Better Funding Clarity",
+        "Strong Application Planning",
+        "Faster Decision Support",
+        "Business Growth Readiness",
+        "Simplified Process",
+      ],
+    },
+
+    /*  14 VIRTUAL CFO */
+    "virtual-cfo": {
+      number: "14",
       title: "Virtual CFO",
       category: "Financial Strategy",
       icon: "fa-solid fa-chart-pie",
