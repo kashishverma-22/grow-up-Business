@@ -1,8 +1,12 @@
 document.addEventListener("DOMContentLoaded", function () {
-  /*  SERVICE DATABASE */
+  /* =========================================================
+     SERVICE DATABASE
+  ========================================================= */
 
   const services = {
-    /*  01 BUSINESS CONSULTING */
+    /* =========================================================
+       01 BUSINESS CONSULTING
+    ========================================================= */
 
     "business-consulting": {
       number: "01",
@@ -14,7 +18,6 @@ document.addEventListener("DOMContentLoaded", function () {
         "Strategic guidance and practical solutions to help businesses improve operations, identify opportunities and achieve sustainable growth.",
 
       overviewTitle: "Build A Stronger Business With",
-
       overviewHighlight: "Smart Strategy.",
 
       overview: [
@@ -92,7 +95,9 @@ document.addEventListener("DOMContentLoaded", function () {
       ],
     },
 
-    /*  02 TELE CALLING */
+    /* =========================================================
+       02 TELE CALLING
+    ========================================================= */
 
     "tele-calling": {
       number: "02",
@@ -104,7 +109,6 @@ document.addEventListener("DOMContentLoaded", function () {
         "Professional telecalling support designed to connect with customers, follow up leads and improve conversions.",
 
       overviewTitle: "Connect With Customers Through",
-
       overviewHighlight: "Professional Calling.",
 
       overview: [
@@ -180,7 +184,9 @@ document.addEventListener("DOMContentLoaded", function () {
       ],
     },
 
-    /*  03 DIGITAL MARKETING */
+    /* =========================================================
+       03 DIGITAL MARKETING
+    ========================================================= */
 
     "digital-marketing": {
       number: "03",
@@ -192,7 +198,6 @@ document.addEventListener("DOMContentLoaded", function () {
         "Result-focused digital marketing strategies to increase visibility, attract customers and build your online presence.",
 
       overviewTitle: "Grow Your Online Presence With",
-
       overviewHighlight: "Digital Marketing.",
 
       overview: [
@@ -269,7 +274,9 @@ document.addEventListener("DOMContentLoaded", function () {
       ],
     },
 
-    /* 04 SOCIAL MEDIA PLANNING */
+    /* =========================================================
+       04 SOCIAL MEDIA PLANNING
+    ========================================================= */
 
     "social-media-planning": {
       number: "04",
@@ -281,7 +288,6 @@ document.addEventListener("DOMContentLoaded", function () {
         "Strategic social media planning, content ideas and campaigns that help brands connect with their audience.",
 
       overviewTitle: "Make Your Brand More Powerful With",
-
       overviewHighlight: "Social Media.",
 
       overview: [
@@ -356,9 +362,9 @@ document.addEventListener("DOMContentLoaded", function () {
       ],
     },
 
-    /* =================================================
+    /* =========================================================
        05 DATA ANALYTICS
-    ================================================= */
+    ========================================================= */
 
     "data-analytics": {
       number: "05",
@@ -370,7 +376,6 @@ document.addEventListener("DOMContentLoaded", function () {
         "Turn your business data into useful insights that support smarter decisions and better performance.",
 
       overviewTitle: "Turn Your Data Into",
-
       overviewHighlight: "Business Insights.",
 
       overview: [
@@ -445,9 +450,9 @@ document.addEventListener("DOMContentLoaded", function () {
       ],
     },
 
-    /* =================================================
+    /* =========================================================
        06 LEADS SERVICES
-    ================================================= */
+    ========================================================= */
 
     "leads-services": {
       number: "06",
@@ -459,7 +464,6 @@ document.addEventListener("DOMContentLoaded", function () {
         "Lead generation solutions designed to help businesses find potential customers and create new sales opportunities.",
 
       overviewTitle: "Find More Potential Customers Through",
-
       overviewHighlight: "Lead Generation.",
 
       overview: [
@@ -534,9 +538,9 @@ document.addEventListener("DOMContentLoaded", function () {
       ],
     },
 
-    /* =================================================
+    /* =========================================================
        07 WEBSITE DESIGNING
-    ================================================= */
+    ========================================================= */
 
     "website-designing": {
       number: "07",
@@ -548,7 +552,6 @@ document.addEventListener("DOMContentLoaded", function () {
         "Modern, responsive and user-friendly websites designed to create a strong digital identity for your business.",
 
       overviewTitle: "Build Your Digital Identity With",
-
       overviewHighlight: "A Professional Website.",
 
       overview: [
@@ -623,9 +626,9 @@ document.addEventListener("DOMContentLoaded", function () {
       ],
     },
 
-    /* =================================================
+    /* =========================================================
        08 CONTENT WRITING
-    ================================================= */
+    ========================================================= */
 
     "content-writing": {
       number: "08",
@@ -637,7 +640,6 @@ document.addEventListener("DOMContentLoaded", function () {
         "Clear, engaging and purposeful content for websites, social media, marketing campaigns and business communication.",
 
       overviewTitle: "Communicate Your Brand Through",
-
       overviewHighlight: "Better Content.",
 
       overview: [
@@ -712,9 +714,9 @@ document.addEventListener("DOMContentLoaded", function () {
       ],
     },
 
-    /* =================================================
+    /* =========================================================
        09 PHOTOGRAPHY
-    ================================================= */
+    ========================================================= */
 
     photography: {
       number: "09",
@@ -726,7 +728,6 @@ document.addEventListener("DOMContentLoaded", function () {
         "Professional photography solutions to showcase your products, services, brand and business professionally.",
 
       overviewTitle: "Showcase Your Business With",
-
       overviewHighlight: "Professional Photography.",
 
       overview: [
@@ -801,9 +802,9 @@ document.addEventListener("DOMContentLoaded", function () {
       ],
     },
 
-    /* =================================================
+    /* =========================================================
        10 CATALOGUE DESIGNING
-    ================================================= */
+    ========================================================= */
 
     "catalogue-designing": {
       number: "10",
@@ -815,7 +816,6 @@ document.addEventListener("DOMContentLoaded", function () {
         "Attractive and professional catalogues that present your products and services in a clear and engaging format.",
 
       overviewTitle: "Present Your Products Through",
-
       overviewHighlight: "Professional Catalogues.",
 
       overview: [
@@ -890,9 +890,9 @@ document.addEventListener("DOMContentLoaded", function () {
       ],
     },
 
-    /* =================================================
+    /* =========================================================
        11 ONLINE MARKETPLACE
-    ================================================= */
+    ========================================================= */
 
     "online-marketplace": {
       number: "11",
@@ -904,7 +904,6 @@ document.addEventListener("DOMContentLoaded", function () {
         "Marketplace management support to help businesses manage products, listings, orders and online sales channels.",
 
       overviewTitle: "Manage Your Online Sales With",
-
       overviewHighlight: "Professional Marketplace Support.",
 
       overview: [
@@ -979,9 +978,9 @@ document.addEventListener("DOMContentLoaded", function () {
       ],
     },
 
-    /* =================================================
+    /* =========================================================
        12 GOVERNMENT TRADE PORTAL
-    ================================================= */
+    ========================================================= */
 
     "government-trade-portal": {
       number: "12",
@@ -993,7 +992,6 @@ document.addEventListener("DOMContentLoaded", function () {
         "Assistance with online government trade portals and related digital processes for businesses.",
 
       overviewTitle: "Simplify Your Digital Business Processes With",
-
       overviewHighlight: "Portal Support.",
 
       overview: [
@@ -1069,7 +1067,10 @@ document.addEventListener("DOMContentLoaded", function () {
       ],
     },
 
-    /*  13 LOAN SERVICE */
+    /* =========================================================
+       13 LOAN SERVICE
+    ========================================================= */
+
     "loan-service": {
       number: "13",
       title: "Loan Service",
@@ -1088,19 +1089,64 @@ document.addEventListener("DOMContentLoaded", function () {
       ],
 
       offers: [
-        { icon: "fa-solid fa-hand-holding-dollar", title: "Loan Guidance", description: "Understand which loan option fits your requirement best." },
-        { icon: "fa-solid fa-file-contract", title: "Documentation Support", description: "Prepare the right documents and application information." },
-        { icon: "fa-solid fa-calculator", title: "Eligibility Review", description: "Check your profile and repayment readiness before applying." },
-        { icon: "fa-solid fa-building-columns", title: "Business Funding", description: "Explore financing options for business growth and expansion." },
-        { icon: "fa-solid fa-chart-line", title: "Financial Planning", description: "Align your funding decision with future business plans." },
-        { icon: "fa-solid fa-check-double", title: "Application Support", description: "Move forward through a clearer, more structured process." },
+        {
+          icon: "fa-solid fa-hand-holding-dollar",
+          title: "Loan Guidance",
+          description:
+            "Understand which loan option fits your requirement best.",
+        },
+        {
+          icon: "fa-solid fa-file-contract",
+          title: "Documentation Support",
+          description:
+            "Prepare the right documents and application information.",
+        },
+        {
+          icon: "fa-solid fa-calculator",
+          title: "Eligibility Review",
+          description:
+            "Check your profile and repayment readiness before applying.",
+        },
+        {
+          icon: "fa-solid fa-building-columns",
+          title: "Business Funding",
+          description:
+            "Explore financing options for business growth and expansion.",
+        },
+        {
+          icon: "fa-solid fa-chart-line",
+          title: "Financial Planning",
+          description:
+            "Align your funding decision with future business plans.",
+        },
+        {
+          icon: "fa-solid fa-check-double",
+          title: "Application Support",
+          description:
+            "Move forward through a clearer, more structured process.",
+        },
       ],
 
       process: [
-        { title: "Assess", description: "Understand your requirement, profile and loan objective." },
-        { title: "Review", description: "Assess eligibility, documentation and suitable options." },
-        { title: "Guide", description: "Receive practical guidance on the next steps." },
-        { title: "Support", description: "Move forward with a more informed and structured application process." },
+        {
+          title: "Assess",
+          description:
+            "Understand your requirement, profile and loan objective.",
+        },
+        {
+          title: "Review",
+          description:
+            "Assess eligibility, documentation and suitable options.",
+        },
+        {
+          title: "Guide",
+          description: "Receive practical guidance on the next steps.",
+        },
+        {
+          title: "Support",
+          description:
+            "Move forward with a more informed and structured application process.",
+        },
       ],
 
       benefitsTitle: "Make Funding Decisions With Confidence",
@@ -1118,7 +1164,10 @@ document.addEventListener("DOMContentLoaded", function () {
       ],
     },
 
-    /*  14 VIRTUAL CFO */
+    /* =========================================================
+       14 VIRTUAL CFO
+    ========================================================= */
+
     "virtual-cfo": {
       number: "14",
       title: "Virtual CFO",
@@ -1137,19 +1186,60 @@ document.addEventListener("DOMContentLoaded", function () {
       ],
 
       offers: [
-        { icon: "fa-solid fa-chart-line", title: "Financial Planning", description: "Create practical budgets, forecasts and growth plans." },
-        { icon: "fa-solid fa-wallet", title: "Cash Flow Management", description: "Track cash movement and plan for upcoming needs." },
-        { icon: "fa-solid fa-file-invoice-dollar", title: "Management Reporting", description: "Receive clear reports that make performance easy to understand." },
-        { icon: "fa-solid fa-bullseye", title: "Profitability Analysis", description: "Identify where margins can improve and costs can be managed." },
-        { icon: "fa-solid fa-handshake", title: "Fundraising Readiness", description: "Prepare financial information for lenders and investors." },
-        { icon: "fa-solid fa-compass", title: "Strategic Guidance", description: "Get a finance-focused perspective for important business decisions." },
+        {
+          icon: "fa-solid fa-chart-line",
+          title: "Financial Planning",
+          description: "Create practical budgets, forecasts and growth plans.",
+        },
+        {
+          icon: "fa-solid fa-wallet",
+          title: "Cash Flow Management",
+          description: "Track cash movement and plan for upcoming needs.",
+        },
+        {
+          icon: "fa-solid fa-file-invoice-dollar",
+          title: "Management Reporting",
+          description:
+            "Receive clear reports that make performance easy to understand.",
+        },
+        {
+          icon: "fa-solid fa-bullseye",
+          title: "Profitability Analysis",
+          description:
+            "Identify where margins can improve and costs can be managed.",
+        },
+        {
+          icon: "fa-solid fa-handshake",
+          title: "Fundraising Readiness",
+          description:
+            "Prepare financial information for lenders and investors.",
+        },
+        {
+          icon: "fa-solid fa-compass",
+          title: "Strategic Guidance",
+          description:
+            "Get a finance-focused perspective for important business decisions.",
+        },
       ],
 
       process: [
-        { title: "Assess", description: "Review your business model, numbers and current priorities." },
-        { title: "Plan", description: "Set budgets, targets and a financial roadmap." },
-        { title: "Monitor", description: "Track performance through regular reports and reviews." },
-        { title: "Guide", description: "Use insights to support confident, timely decisions." },
+        {
+          title: "Assess",
+          description:
+            "Review your business model, numbers and current priorities.",
+        },
+        {
+          title: "Plan",
+          description: "Set budgets, targets and a financial roadmap.",
+        },
+        {
+          title: "Monitor",
+          description: "Track performance through regular reports and reviews.",
+        },
+        {
+          title: "Guide",
+          description: "Use insights to support confident, timely decisions.",
+        },
       ],
 
       benefitsTitle: "Bring Financial Leadership To Your Business",
@@ -1168,9 +1258,9 @@ document.addEventListener("DOMContentLoaded", function () {
     },
   };
 
-  /* =====================================================
+  /* =========================================================
      GET SERVICE FROM URL
-  ===================================================== */
+  ========================================================= */
 
   const urlParams = new URLSearchParams(window.location.search);
 
@@ -1182,59 +1272,55 @@ document.addEventListener("DOMContentLoaded", function () {
 
   const service = services[serviceKey];
 
+  /* =========================================================
+     SERVICE PRICING
+  ========================================================= */
+
   const websitePricing = document.getElementById("websitePricing");
-  if (websitePricing && serviceKey === "website-designing") {
-    websitePricing.hidden = false;
+
+  if (websitePricing) {
+    websitePricing.hidden = serviceKey !== "website-designing";
   }
 
   const cfoPricing = document.getElementById("cfoPricing");
-  if (cfoPricing && serviceKey === "virtual-cfo") {
-    cfoPricing.hidden = false;
+
+  if (cfoPricing) {
+    cfoPricing.hidden = serviceKey !== "virtual-cfo";
   }
 
-  /* =====================================================
+  /* =========================================================
      ELEMENTS
-  ===================================================== */
+  ========================================================= */
 
   const heroIcon = document.getElementById("heroIcon");
-
   const heroBigIcon = document.getElementById("heroBigIcon");
-
   const heroCategory = document.getElementById("heroCategory");
-
   const serviceTitle = document.getElementById("serviceTitle");
-
   const heroDescription = document.getElementById("serviceShortDescription");
-
   const breadcrumbTitle = document.getElementById("breadcrumbTitle");
 
   const overviewTitle = document.getElementById("overviewTitle");
-
   const overviewContent = document.getElementById("overviewContent");
-
   const overviewIcon = document.getElementById("overviewIcon");
-
   const overviewNumber = document.getElementById("overviewNumber");
-
   const overviewCardTitle = document.getElementById("overviewCardTitle");
 
   const offerGrid = document.getElementById("offerGrid");
-
   const processGrid = document.getElementById("processGrid");
 
   const benefitsTitle = document.getElementById("benefitsTitle");
-
   const benefitsDescription = document.getElementById("benefitsDescription");
-
   const benefitsList = document.getElementById("benefitsList");
 
-  /*  UPDATE PAGE TITLE */
+  /* =========================================================
+     UPDATE PAGE TITLE
+  ========================================================= */
 
   document.title = `${service.title} | Grow Up With RD`;
 
-  /* =====================================================
+  /* =========================================================
      HERO
-  ===================================================== */
+  ========================================================= */
 
   if (heroIcon) {
     heroIcon.className = service.icon;
@@ -1260,20 +1346,22 @@ document.addEventListener("DOMContentLoaded", function () {
     breadcrumbTitle.textContent = service.title;
   }
 
-  /* =====================================================
+  /* =========================================================
      OVERVIEW
-  ===================================================== */
+  ========================================================= */
 
   if (overviewTitle) {
     overviewTitle.innerHTML = `
-            ${service.overviewTitle}
-            <span>${service.overviewHighlight}</span>
-        `;
+      ${service.overviewTitle}
+      <span>${service.overviewHighlight}</span>
+    `;
   }
 
   if (overviewContent) {
     overviewContent.innerHTML = service.overview
-      .map((paragraph) => `<p>${paragraph}</p>`)
+      .map(function (paragraph) {
+        return `<p>${paragraph}</p>`;
+      })
       .join("");
   }
 
@@ -1289,65 +1377,61 @@ document.addEventListener("DOMContentLoaded", function () {
     overviewCardTitle.textContent = service.title;
   }
 
-  /* =====================================================
+  /* =========================================================
      OFFERS
-  ===================================================== */
+  ========================================================= */
 
   if (offerGrid) {
     offerGrid.innerHTML = service.offers
-      .map(
-        (offer) => `<article class="offer-card">
-                      <div class="offer-icon">
-                        <i class="${offer.icon}"></i>
-                      </div>
-                      <h3>
-                        ${offer.title}
-                      </h3>
-                      <p>
-                        ${offer.description}
-                      </p>
-                    </article>  `,
-      )
+      .map(function (offer) {
+        return `
+          <article class="offer-card">
+            <div class="offer-icon">
+              <i class="${offer.icon}"></i>
+            </div>
+
+            <h3>${offer.title}</h3>
+
+            <p>${offer.description}</p>
+          </article>
+        `;
+      })
       .join("");
   }
 
-  /* =====================================================
+  /* =========================================================
      PROCESS
-  ===================================================== */
+  ========================================================= */
 
   if (processGrid) {
     processGrid.innerHTML = service.process
-      .map(
-        (step, index) => `
-                        <article class="process-card">
+      .map(function (step, index) {
+        return `
+          <article class="process-card">
 
-                            <div class="process-number">
-                                ${String(index + 1).padStart(2, "0")}
-                            </div>
+            <div class="process-number">
+              ${String(index + 1).padStart(2, "0")}
+            </div>
 
-                            <h3>
-                                ${step.title}
-                            </h3>
+            <h3>${step.title}</h3>
 
-                            <p>
-                                ${step.description}
-                            </p>
+            <p>${step.description}</p>
 
-                        </article>
-                    `,
-      )
+          </article>
+        `;
+      })
       .join("");
   }
 
-  /* =====================================================
+  /* =========================================================
      BENEFITS
-  ===================================================== */
+  ========================================================= */
 
   if (benefitsTitle) {
     benefitsTitle.innerHTML = `
-            ${service.benefitsTitle}
-            <span>For Your Business.</span>
-        `;
+      ${service.benefitsTitle}
+      <span>For Your Business.</span>
+    `;
   }
 
   if (benefitsDescription) {
@@ -1356,37 +1440,38 @@ document.addEventListener("DOMContentLoaded", function () {
 
   if (benefitsList) {
     benefitsList.innerHTML = service.benefits
-      .map(
-        (benefit) => `
-                        <div class="benefit-item">
+      .map(function (benefit) {
+        return `
+          <div class="benefit-item">
 
-                            <i class="fa-solid fa-check"></i>
+            <i class="fa-solid fa-check"></i>
 
-                            <h3>
-                                ${benefit}
-                            </h3>
+            <h3>${benefit}</h3>
 
-                        </div>
-                    `,
-      )
+          </div>
+        `;
+      })
       .join("");
   }
 
-  /* =====================================================
+  /* =========================================================
      MOBILE NAVIGATION
-  ===================================================== */
+  ========================================================= */
 
   const menuToggle = document.getElementById("menuToggle");
-
   const navMenu = document.getElementById("navMenu");
 
   if (menuToggle && navMenu) {
-    menuToggle.addEventListener("click", function () {
+    menuToggle.addEventListener("click", function (event) {
+      event.stopPropagation();
+
       navMenu.classList.toggle("active");
 
       const icon = menuToggle.querySelector("i");
 
-      if (!icon) return;
+      if (!icon) {
+        return;
+      }
 
       if (navMenu.classList.contains("active")) {
         icon.classList.remove("fa-bars");
@@ -1398,20 +1483,23 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
-  /* =====================================================
+  /* =========================================================
      MOBILE DROPDOWN
-  ===================================================== */
+  ========================================================= */
 
   const dropdowns = document.querySelectorAll(".dropdown");
 
   dropdowns.forEach(function (dropdown) {
     const dropdownToggle = dropdown.querySelector(".dropdown-toggle");
 
-    if (!dropdownToggle) return;
+    if (!dropdownToggle) {
+      return;
+    }
 
     dropdownToggle.addEventListener("click", function (event) {
       if (window.innerWidth <= 992) {
         event.preventDefault();
+        event.stopPropagation();
 
         dropdowns.forEach(function (otherDropdown) {
           if (otherDropdown !== dropdown) {
@@ -1424,9 +1512,9 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
-  /* =====================================================
+  /* =========================================================
      CLOSE MOBILE MENU ON LINK CLICK
-  ===================================================== */
+  ========================================================= */
 
   const navLinks = document.querySelectorAll(
     ".nav-menu a:not(.dropdown-toggle)",
@@ -1446,7 +1534,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
           if (icon) {
             icon.classList.remove("fa-xmark");
-
             icon.classList.add("fa-bars");
           }
         }
@@ -1454,12 +1541,14 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
-  /* =====================================================
+  /* =========================================================
      CLOSE MOBILE MENU ON OUTSIDE CLICK
-  ===================================================== */
+  ========================================================= */
 
   document.addEventListener("click", function (event) {
-    if (!navMenu || !menuToggle) return;
+    if (!navMenu || !menuToggle) {
+      return;
+    }
 
     const clickedInsideMenu = navMenu.contains(event.target);
 
@@ -1481,15 +1570,14 @@ document.addEventListener("DOMContentLoaded", function () {
 
       if (icon) {
         icon.classList.remove("fa-xmark");
-
         icon.classList.add("fa-bars");
       }
     }
   });
 
-  /* =====================================================
+  /* =========================================================
      RESET MOBILE MENU ON DESKTOP
-  ===================================================== */
+  ========================================================= */
 
   window.addEventListener("resize", function () {
     if (window.innerWidth > 992) {
@@ -1506,301 +1594,387 @@ document.addEventListener("DOMContentLoaded", function () {
 
         if (icon) {
           icon.classList.remove("fa-xmark");
-
           icon.classList.add("fa-bars");
         }
       }
     }
   });
 
-  /* =====================================================
-     EMAILJS CONFIGURATION
-  ===================================================== */
+  /* =========================================================
+     FORMSUBMIT EMAIL CONFIGURATION
+  ========================================================= */
 
-  const EMAILJS_PUBLIC_KEY = "YOUR_PUBLIC_KEY";
-
-  const SERVICE_ID = "YOUR_SERVICE_ID";
-
-  const TEMPLATE_ID = "YOUR_TEMPLATE_ID";
-
-  /* =====================================================
-     INITIALIZE EMAILJS
-  ===================================================== */
-
-  if (typeof emailjs !== "undefined") {
-    emailjs.init({
-      publicKey: EMAILJS_PUBLIC_KEY,
-    });
-  } else {
-    console.error("EmailJS library is not loaded.");
-  }
-
-  /* =====================================================
-     SERVICE ENQUIRY FORM
-  ===================================================== */
+  const FORMSUBMIT_EMAIL = "growupwithrohitdhiman@gmail.com";
 
   const serviceForm = document.getElementById("serviceEnquiryForm");
 
   if (serviceForm) {
-    /* =================================================
-       FORM ELEMENTS
-    ================================================= */
+    /* =======================================================
+       FORMSUBMIT AJAX ENDPOINT
 
-    const nameInput = document.getElementById("userName");
+       IMPORTANT:
+       AJAX endpoint is used so the FormSubmit page
+       does NOT open after submitting.
+    ======================================================= */
 
-    const businessInput = document.getElementById("businessName");
+    const formSubmitURL = `https://formsubmit.co/ajax/${FORMSUBMIT_EMAIL}`;
 
-    const phoneInput = document.getElementById("userPhone");
+    /* =======================================================
+       HELPER - SET HIDDEN FIELD
+    ======================================================= */
 
-    const emailInput = document.getElementById("userEmail");
+    function setHiddenField(name, value) {
+      let input = serviceForm.querySelector(`input[name="${name}"]`);
 
-    const messageInput = document.getElementById("userMessage");
+      if (!input) {
+        input = document.createElement("input");
 
-    const serviceInput = document.getElementById("serviceName");
+        input.type = "hidden";
+        input.name = name;
+
+        serviceForm.appendChild(input);
+      }
+
+      input.value = value;
+    }
+
+    /* =======================================================
+       INITIAL HIDDEN FIELDS
+    ======================================================= */
+
+    setHiddenField("_subject", `New Service Enquiry - ${service.title}`);
+
+    setHiddenField("_captcha", "false");
+
+    setHiddenField("_template", "table");
+
+    setHiddenField("service_name", service.title);
+
+    setHiddenField("service_category", service.category);
+
+    setHiddenField("service_number", service.number);
+
+    setHiddenField("page_url", window.location.href);
+
+    setHiddenField("submission_date", new Date().toLocaleString("en-IN"));
+
+    /* =======================================================
+       AUTO FILL SERVICE NAME
+    ======================================================= */
+
+    const serviceNameInput = document.getElementById("serviceName");
+
+    if (serviceNameInput) {
+      serviceNameInput.value = service.title;
+    }
+
+    /* =======================================================
+       AUTO FILL FORM NAME
+    ======================================================= */
 
     const formNameInput = document.getElementById("formName");
 
-    const serviceDisplay = document.getElementById("serviceDisplay");
-
-    const submitBtn = serviceForm.querySelector('button[type="submit"]');
-
-    /* =================================================
-       AUTOMATIC SERVICE NAME
-    ================================================= */
-
-    if (serviceInput) {
-      serviceInput.value = service.title;
-    }
-
     if (formNameInput) {
-      formNameInput.value = `${service.title} Enquiry`;
+      formNameInput.value = "Service Enquiry Form";
     }
+
+    /* =======================================================
+       SERVICE DISPLAY
+    ======================================================= */
+
+    const serviceDisplay = document.getElementById("serviceDisplay");
 
     if (serviceDisplay) {
       serviceDisplay.textContent = service.title;
     }
 
-    /* =================================================
+    /* =======================================================
        FORM SUBMIT
-    ================================================= */
+    ======================================================= */
 
-    serviceForm.addEventListener("submit", function (event) {
+    serviceForm.addEventListener("submit", async function (event) {
+      /*
+          IMPORTANT:
+          Prevent normal FormSubmit submission.
+          Otherwise FormSubmit's thank-you page will open.
+        */
+
       event.preventDefault();
 
-      /* =========================================
-           GET VALUES
-        ========================================= */
+      /* ===================================================
+           FORM ELEMENTS
+        =================================================== */
 
-      const userName = nameInput ? nameInput.value.trim() : "";
+      const userName = document.getElementById("userName");
 
-      const businessName = businessInput ? businessInput.value.trim() : "";
+      const businessName = document.getElementById("businessName");
 
-      const userPhone = phoneInput ? phoneInput.value.trim() : "";
+      const userPhone = document.getElementById("userPhone");
 
-      const userEmail = emailInput ? emailInput.value.trim() : "";
+      const userEmail = document.getElementById("userEmail");
 
-      const userMessage = messageInput ? messageInput.value.trim() : "";
+      const userMessage = document.getElementById("userMessage");
 
-      /* =========================================
-           BASIC VALIDATION
-        ========================================= */
+      /* ===================================================
+           VALUES
+        =================================================== */
 
-      if (!userName) {
-        if (nameInput) {
-          nameInput.focus();
+      const nameValue = userName ? userName.value.trim() : "";
+
+      const businessValue = businessName ? businessName.value.trim() : "";
+
+      const phoneValue = userPhone ? userPhone.value.trim() : "";
+
+      const emailValue = userEmail ? userEmail.value.trim() : "";
+
+      const messageValue = userMessage ? userMessage.value.trim() : "";
+
+      /* ===================================================
+           NAME VALIDATION
+        =================================================== */
+
+      if (nameValue.length < 2) {
+        alert("Please enter your full name.");
+
+        if (userName) {
+          userName.focus();
         }
 
         return;
       }
 
-      if (!userPhone) {
-        if (phoneInput) {
-          phoneInput.focus();
+      /* ===================================================
+           PHONE VALIDATION
+        =================================================== */
+
+      const phonePattern = /^[6-9]\d{9}$/;
+
+      if (!phonePattern.test(phoneValue)) {
+        alert("Please enter a valid 10-digit Indian mobile number.");
+
+        if (userPhone) {
+          userPhone.focus();
         }
 
         return;
       }
 
-      if (!userEmail) {
-        if (emailInput) {
-          emailInput.focus();
-        }
-
-        return;
-      }
-
-      /* =========================================
+      /* ===================================================
            EMAIL VALIDATION
-        ========================================= */
+        =================================================== */
 
       const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-      if (!emailPattern.test(userEmail)) {
+      if (!emailPattern.test(emailValue)) {
+        alert("Please enter a valid email address.");
 
-        if (emailInput) {
-          emailInput.focus();
+        if (userEmail) {
+          userEmail.focus();
         }
 
         return;
       }
 
-      /* =========================================
-           PHONE VALIDATION
-        ========================================= */
+      /* ===================================================
+           MESSAGE VALIDATION
+        =================================================== */
 
-      const phonePattern = /^[0-9+\-\s()]{7,20}$/;
+      if (messageValue.length < 5) {
+        alert("Please enter your enquiry.");
 
-      if (!phonePattern.test(userPhone)) {
-        if (phoneInput) {
-          phoneInput.focus();
+        if (userMessage) {
+          userMessage.focus();
         }
 
         return;
       }
 
-      /* =========================================
-           EMAILJS CHECK
-        ========================================= */
+      /* ===================================================
+           UPDATE FORM DATA
+        =================================================== */
 
-      if (typeof emailjs === "undefined") {
-        return;
+      setHiddenField("_subject", `New Service Enquiry - ${service.title}`);
+
+      setHiddenField("service_name", service.title);
+
+      setHiddenField("service_category", service.category);
+
+      setHiddenField("service_number", service.number);
+
+      setHiddenField("page_url", window.location.href);
+
+      setHiddenField("submission_date", new Date().toLocaleString("en-IN"));
+
+      /* ===================================================
+           REPLY TO CUSTOMER EMAIL
+        =================================================== */
+
+      setHiddenField("_replyto", emailValue);
+
+      /* ===================================================
+           BUSINESS NAME
+           Make sure it is included even if HTML
+           does not have a name attribute.
+        =================================================== */
+
+      if (businessName) {
+        setHiddenField("business_name", businessValue);
       }
 
-      /* =========================================
-           BUTTON LOADING
-        ========================================= */
+      /* ===================================================
+           ENSURE MAIN FORM FIELDS HAVE NAME ATTRIBUTES
+        =================================================== */
 
-      const originalButtonText = submitBtn
-        ? submitBtn.innerHTML
-        : "Send Enquiry";
-
-      if (submitBtn) {
-        submitBtn.disabled = true;
-
-        submitBtn.innerHTML = `
-                        <i class="fa-solid fa-spinner fa-spin"></i>
-                        Sending...
-                    `;
+      if (userName && !userName.name) {
+        userName.name = "user_name";
       }
 
-      /* =========================================
-           EMAILJS TEMPLATE PARAMETERS
-        ========================================= */
+      if (userPhone && !userPhone.name) {
+        userPhone.name = "user_phone";
+      }
 
-      const templateParams = {
-        /* ==============================
-             SERVICE INFORMATION
-          ============================== */
+      if (userEmail && !userEmail.name) {
+        userEmail.name = "user_email";
+      }
 
-        form_name: `${service.title} Enquiry`,
+      if (userMessage && !userMessage.name) {
+        userMessage.name = "message";
+      }
 
-        service_name: service.title,
+      /* ===================================================
+           SUBMIT BUTTON
+        =================================================== */
 
-        service_category: service.category,
+      const submitButton = serviceForm.querySelector(
+        'button[type="submit"], input[type="submit"]',
+      );
 
-        service_number: service.number,
+      let originalButtonText = "";
 
-        /* ==============================
-             CUSTOMER INFORMATION
-          ============================== */
+      if (submitButton) {
+        if (submitButton.tagName === "BUTTON") {
+          originalButtonText = submitButton.innerHTML;
 
-        user_name: userName,
+          submitButton.innerHTML = `
+              <i class="fa-solid fa-spinner fa-spin"></i>
+              Sending...
+            `;
+        } else {
+          originalButtonText = submitButton.value;
 
-        name: userName,
+          submitButton.value = "Sending...";
+        }
 
-        business: businessName,
+        submitButton.disabled = true;
+      }
 
-        business_name: businessName,
+      /* ===================================================
+           SEND FORM USING AJAX
+        =================================================== */
 
-        user_phone: userPhone,
+      try {
+        const formData = new FormData(serviceForm);
 
-        phone: userPhone,
+        const response = await fetch(formSubmitURL, {
+          method: "POST",
 
-        user_email: userEmail,
+          headers: {
+            Accept: "application/json",
+          },
 
-        email: userEmail,
+          body: formData,
+        });
 
-        message: userMessage,
+        let result = {};
 
-        /* ==============================
-             EXTRA INFORMATION
-          ============================== */
+        try {
+          result = await response.json();
+        } catch (jsonError) {
+          result = {};
+        }
 
-        service: service.title,
+        /* ===============================================
+             SUCCESS
+          =============================================== */
 
-        page_url: window.location.href,
+        if (response.ok) {
+          alert("Thank you! Your enquiry has been submitted successfully.");
 
-        date: new Date().toLocaleString("en-IN"),
-      };
-
-      console.log("EmailJS Template Params:", templateParams);
-
-      /* =========================================
-           SEND EMAIL
-        ========================================= */
-
-      emailjs
-        .send(SERVICE_ID, TEMPLATE_ID, templateParams)
-
-        .then(function (response) {
-          console.log("EMAILJS SUCCESS:", response.status, response.text);
-
-          /* ==============================
-                 SUCCESS MESSAGE
-              ============================== */
-
-          alert(
-            `Thank you! Your enquiry for ${service.title} has been sent successfully. Our team will contact you soon.`,
-          );
+          /* Clear form */
 
           serviceForm.reset();
 
-          /* ==============================
-                 RESTORE SERVICE
-              ============================== */
+          /* Restore service information */
 
-          if (serviceInput) {
-            serviceInput.value = service.title;
+          if (serviceNameInput) {
+            serviceNameInput.value = service.title;
           }
 
           if (formNameInput) {
-            formNameInput.value = `${service.title} Enquiry`;
+            formNameInput.value = "Service Enquiry Form";
           }
 
           if (serviceDisplay) {
             serviceDisplay.textContent = service.title;
           }
 
-          /* ==============================
-                 RESTORE BUTTON
-              ============================== */
+          /* Restore hidden fields */
 
-          if (submitBtn) {
-            submitBtn.disabled = false;
+          setHiddenField("_subject", `New Service Enquiry - ${service.title}`);
 
-            submitBtn.innerHTML = originalButtonText;
+          setHiddenField("_captcha", "false");
+
+          setHiddenField("_template", "table");
+
+          setHiddenField("service_name", service.title);
+
+          setHiddenField("service_category", service.category);
+
+          setHiddenField("service_number", service.number);
+
+          setHiddenField("page_url", window.location.href);
+
+          setHiddenField("submission_date", new Date().toLocaleString("en-IN"));
+        } else {
+
+        /* ===============================================
+             ERROR
+          =============================================== */
+          console.error("FormSubmit Error:", result);
+
+          alert(result.message || "Something went wrong. Please try again.");
+        }
+      } catch (error) {
+        /* ===================================================
+           NETWORK ERROR
+        =================================================== */
+
+        console.error("FormSubmit Error:", error);
+
+        alert(
+          "Unable to send your enquiry. Please check your internet connection and try again.",
+        );
+      } finally {
+        /* ===================================================
+           RESTORE BUTTON
+        =================================================== */
+
+        if (submitButton) {
+          if (submitButton.tagName === "BUTTON") {
+            submitButton.innerHTML = originalButtonText;
+          } else {
+            submitButton.value = originalButtonText;
           }
-        })
 
-        .catch(function (error) {
-          console.error("EMAILJS ERROR:", error);
-
-          /* ==============================
-                 ERROR MESSAGE
-              ============================== */
-
-          alert("Sorry! Your enquiry could not be sent. Please try again.");
-
-          /* ==============================
-                 RESTORE BUTTON
-              ============================== */
-
-          if (submitBtn) {
-            submitBtn.disabled = false;
-
-            submitBtn.innerHTML = originalButtonText;
-          }
-        });
+          submitButton.disabled = false;
+        }
+      }
     });
   }
+
+  /* =========================================================
+     CONSOLE CHECK
+  ========================================================= */
+
+  console.log(`Grow Up With RD | Service Loaded: ${service.title}`);
 });

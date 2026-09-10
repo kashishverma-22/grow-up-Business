@@ -7,7 +7,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   if (!form) return;
 
-  form.addEventListener("submit", function (e) {
+  form.addEventListener("submit", async function (e) {
     e.preventDefault();
 
     let valid = true;
@@ -96,13 +96,45 @@ document.addEventListener("DOMContentLoaded", function () {
       return;
     }
 
-    /* DEMO SUCCESS */
+    const submitButton = form.querySelector('button[type="submit"]');
+    const originalButtonText = submitButton ? submitButton.innerHTML : "";
 
-    successMessage.classList.add("show");
+    if (submitButton) {
+      submitButton.disabled = true;
+      submitButton.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending...';
+    }
 
-    errorMessage.classList.remove("show");
+    form.querySelector('input[name="_replyto"]').value = emailValue;
+    form.querySelector('input[name="page_url"]').value = window.location.href;
 
-    form.reset();
+    try {
+      const response = await fetch("https://formsubmit.co/ajax/growupwithrohitdhiman@gmail.com", {
+        method: "POST",
+        headers: { Accept: "application/json" },
+        body: new FormData(form),
+      });
+
+      const result = await response.json().catch(() => ({}));
+
+      if (!response.ok) {
+        throw new Error(result.message || "Unable to send the enquiry.");
+      }
+
+      successMessage.classList.add("show");
+      errorMessage.classList.remove("show");
+      form.reset();
+    } catch (error) {
+      console.error("FormSubmit Error:", error);
+      errorMessage.querySelector("span").textContent =
+        "Unable to send your enquiry. Please try again.";
+      errorMessage.classList.add("show");
+      successMessage.classList.remove("show");
+    } finally {
+      if (submitButton) {
+        submitButton.disabled = false;
+        submitButton.innerHTML = originalButtonText;
+      }
+    }
   });
 
   /* =================================================
